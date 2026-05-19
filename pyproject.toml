@@ -1,0 +1,76 @@
+[project]
+name = "agentic-rag-market-intel"
+version = "0.1.0"
+description = "An agentic RAG pipeline with query rewriting, hybrid retrieval, cross-encoder rerank, CRAG fallback and RAGAS evaluation, targeting vertical-domain market intelligence."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [
+    { name = "ganhejun", email = "ganhejun@gmail.com" },
+]
+keywords = ["rag", "agentic-rag", "llm", "retrieval", "faiss", "bm25", "ragas", "langchain"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+dependencies = [
+    # LangChain ecosystem
+    "langchain==0.3.27",
+    "langchain-core==0.3.83",
+    "langchain-community==0.3.25",
+    "langchain-openai==0.3.23",
+    "langchain-huggingface>=0.0.3",
+    # Vector / sparse retrieval
+    "faiss-cpu==1.11.0",
+    "rank-bm25==0.2.2",
+    "sentence-transformers>=2.6.1",
+    # PDF parsing
+    "pymupdf==1.26.1",
+    "pypdf==5.6.0",
+    # Evaluation
+    "ragas==0.1.9",
+    # Utility
+    "pyyaml>=6.0",
+    "pandas>=2.0",
+    "requests>=2.32",
+    "python-dotenv>=1.0",
+    "tqdm>=4.66",
+    "datasets>=2.18",
+    "openai>=1.40",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-cov>=5.0",
+    "ruff>=0.5",
+]
+
+[project.urls]
+Homepage = "https://github.com/ganhejun/agentic-rag-market-intel"
+Repository = "https://github.com/ganhejun/agentic-rag-market-intel"
+Issues = "https://github.com/ganhejun/agentic-rag-market-intel/issues"
+
+[project.scripts]
+agentic-rag = "main:cli"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["main", "data_generator", "run_eval"]
+
+[tool.setuptools.packages.find]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-ra -q"

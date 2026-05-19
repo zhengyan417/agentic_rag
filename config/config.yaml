@@ -1,0 +1,30 @@
+project_name: agentic_rag_semiconductor
+vertical_domain: "Semiconductor quarterly earnings & market trend intelligence"
+data_dir: data
+index_dir: artifacts
+embedding_model: BAAI/bge-m3
+reranker_model: BAAI/bge-reranker-base
+top_k:
+  vector: 6
+  bm25: 6
+fusion:
+  rrf_k: 60
+  bm25_weight: 0.45
+  vector_weight: 0.55
+rerank:
+  max_candidates: 12
+  score_threshold: 0.36
+crag:
+  low_confidence_threshold: 0.42
+  external_search_provider: tavily
+  external_top_k: 5
+evaluation:
+  sample_questions:
+    - "Q4 2025 哪个市场贡献了收入增长的主要部分?"
+    - "Neptune 产品线的核心卖点是什么?"
+    - "2024 年 Unilever 的营收趋势有哪些显著变化?"
+    - "注意力机制论文里提出的多头注意力优势是什么?"
+  metrics: [context_precision, faithfulness, answer_relevance]
+llm:
+  model: gpt-4o-mini
+  model_url: https://api.openai.com/v1

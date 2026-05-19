@@ -1,0 +1,82 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+develop-eggs/
+downloads/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+MANIFEST
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# pytest / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# mypy / type checkers
+.mypy_cache/
+.pyre/
+.pytype/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Project-specific: built indices & runtime artifacts
+artifacts/
+*.pkl
+*.faiss
+
+# Project-specific: evaluation outputs / logs / checkpoints
+eval_run.log
+eval_checkpoint.json
+eval_results.csv
+
+# Hugging Face / sentence-transformers model cache
+.cache/
+
+# deepeval local cache
+.deepeval/
+.deepeval_telemetry.txt
+
+# uv / poetry lockfiles can be committed if desired; ignored by default for libraries
+# uv.lock
+# poetry.lock

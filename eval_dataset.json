@@ -1,0 +1,1202 @@
+[
+  {
+    "question": "企业通过什么举措在应对气候变化中发挥作用？",
+    "answer": "通过企业社会责任（CSR）倡议。",
+    "type": "直接事实题",
+    "contexts": [
+      "to changing conditions and recover from disruptions. \nSustainable Business Practices \nCorporate Responsibility \nBusinesses play a significant role in addressing climate change through corporate social \nresponsibility (CSR) initiatives. This includes reducing emissions, enhancing energy",
+      "teachers' knowledge and skills. Supportive networks and communities of practice enable the \nsharing of ideas and experiences. \nCommunity Education \nCommunity education initiatives raise awareness and promote action at the local level. \nWorkshops, seminars, and public events can engage diverse audiences and encourage",
+      "and resources, and supporting climate action in developing countries. Collective action \nstrengthens global resilience and ensures a more sustainable future. \nInterdisciplinary Approaches \nInterdisciplinary approaches integrate diverse perspectives and expertise to address climate"
+    ]
+  },
+  {
+    "question": "为什么天然气常被视为通向更清洁能源转型的“桥梁燃料”，并且这一转型通常需要哪些政策层面的配合？",
+    "answer": "片段指出天然气是碳强度最低的化石燃料，因此相较其他化石燃料更有利于降低排放，常被视为向更清洁能源过渡的“桥梁燃料”。同时，片段提到气候政策举措包括设定减排目标、投资可再生能源、推广电动汽车，且州和地方政府也发挥重要作用；这些政策配合有助于推动从化石能源（包括天然气）向更清洁能源体系的转型。",
+    "type": "推理融合题",
+    "contexts": [
+      "change and air quality issues. The global oil industry is vast, involving extraction, refining, \nand distribution, with significant geopolitical and economic implications. \nNatural Gas \nNatural gas is the least carbon-intensive fossil fuel and is often seen as a \"bridge fuel\" to a",
+      "agriculture. These technologies can also improve disaster response and resource management. \nBlockchain for Climate Action \nBlockchain technology can enhance transparency and accountability in climate action efforts. \nIt can be used for tracking carbon credits, verifying renewable energy transactions, and",
+      "climate policies. Initiatives include setting emission reduction targets, investing in renewable \nenergy, and promoting electric vehicles. State and local governments also play crucial roles \nin climate action. \nChina's Climate Strategy"
+    ]
+  },
+  {
+    "question": "若一项气候策略既要提升透明度、问责与包容性，又要增强韧性与可持续性，应结合哪两类做法？",
+    "answer": "应结合参与式治理（让公民与利益相关方参与决策，以提升透明度、问责与包容性）以及将原住民知识融入气候策略（以增强韧性与可持续性）。",
+    "type": "推理融合题",
+    "contexts": [
+      "Participatory Governance \nParticipatory governance involves actively engaging citizens and stakeholders in decision-\nmaking processes. This approach enhances transparency, accountability, and inclusivity. \nParticipatory governance can take various forms, such as citizen assemblies, participatory",
+      "sustained ecosystems for generations. Integrating indigenous knowledge into climate \nstrategies enhances resilience and sustainability. \nIndigenous Leadership \nIndigenous communities are at the forefront of climate action, advocating for the protection",
+      "Taking Action \nIndividual Actions \nIndividuals can make a difference by adopting sustainable practices in their daily lives. This"
+    ]
+  },
+  {
+    "question": "文档是否提到“实现SDGs只需要单独推进气候行动，不必与减贫、健康或平等结合”？",
+    "answer": "否。文档明确指出，实现SDGs需要将气候行动与减贫、改善健康和促进平等的努力相结合，并强调整体性方法。",
+    "type": "反向验证题",
+    "contexts": [
+      "Healthy ecosystems provide services such as water filtration, pollination, and climate \nregulation. Protecting and restoring ecosystems enhances their ability to support human life \nand biodiversity. Ecosystem-based approaches to climate action can deliver multiple benefits.",
+      "energy storage systems are expanding the potential of renewable energy. Continued research",
+      "addressing global challenges, including climate change. Achieving the SDGs requires \nintegrating climate action with efforts to reduce poverty, improve health, and promote \nequality. A holistic approach ensures sustainable and inclusive development. \nResilient and Equitable World"
+    ]
+  },
+  {
+    "question": "文档是否提到“参与式治理”会降低透明度和包容性？",
+    "answer": "没有。文档明确说参与式治理通过让公民和利益相关者参与决策来增强透明度、问责制和包容性。",
+    "type": "反向验证题",
+    "contexts": [
+      "capture and storage (BECCS), direct air capture, and mineral carbonation. Scaling up these \ntechnologies is essential for achieving net-zero emissions. \nAdvanced Materials \nDeveloping advanced materials that enhance energy efficiency and reduce emissions is a key",
+      "and storage, and sustainable agriculture. Collaboration between governments, industries, and \nacademia is essential for fostering innovation. \nRenewable Energy Technology \nInvesting in research and development of renewable energy technologies can lead to more",
+      "Participatory Governance \nParticipatory governance involves actively engaging citizens and stakeholders in decision-\nmaking processes. This approach enhances transparency, accountability, and inclusivity. \nParticipatory governance can take various forms, such as citizen assemblies, participatory"
+    ]
+  },
+  {
+    "question": "文档是否说明“北极变暖速度低于全球平均水平”？",
+    "answer": "否。文档指出北极变暖速度超过全球平均水平的两倍。",
+    "type": "反向验证题",
+    "contexts": [
+      "The Arctic is warming at more than twice the global average rate, leading to significant ice \nloss. Antarctic ice sheets are also losing mass, contributing to sea level rise. This melting \naffects global ocean currents and weather patterns. \nGlacial Retreat",
+      "atmosphere. Deforestation reduces the number of trees that can absorb CO2, exacerbating the \ngreenhouse effect. \nTropical Deforestation \nTropical rainforests are particularly important for carbon storage. Deforestation in the \nAmazon, Congo Basin, and Southeast Asia has significant impacts on global carbon cycles",
+      "cover cropping, and reduced tillage. Healthy soils store more carbon and support resilient \necosystems. This approach can help mitigate climate change while improving farm \nproductivity."
+    ]
+  },
+  {
+    "question": "文段中提到哪些人群在高温相关健康风险（如热衰竭、热射病）中更脆弱，且应通过哪些策略来降低风险？",
+    "answer": "更脆弱的人群包括老年人、儿童和户外工作者；降低风险的策略包括设立降温中心以及开展公共卫生宣传活动等热缓解措施。",
+    "type": "推理融合题",
+    "contexts": [
+      "such as heat exhaustion and heatstroke. Vulnerable populations, including the elderly, \nchildren, and outdoor workers, are particularly at risk. Heat mitigation strategies, such as \ncooling centers and public health campaigns, are essential. \nVector-Borne Diseases",
+      "Job Creation and Workforce Development \nGreen Jobs \nThe transition to a green economy creates job opportunities in renewable energy, energy",
+      "climate policies. Initiatives include setting emission reduction targets, investing in renewable"
+    ]
+  },
+  {
+    "question": "文档是否提到“通过削弱国际机构来推进全球气候治理”？",
+    "answer": "没有。文档提到的是“加强国际机构和协议、分享技术与知识，并向发展中国家提供资金支持”是全球气候治理的关键组成部分。",
+    "type": "反向验证题",
+    "contexts": [
+      "Public Transportation Innovations \nInvestments in efficient and reliable public transportation systems can reduce the number of",
+      "Strengthening international institutions and agreements, sharing technology and knowledge, \nand providing financial support to developing countries are key components of global climate \ngovernance. \nPublic-Private Partnerships",
+      "growth and environmental sustainability. Ensuring just transition policies support workers in \ntraditional industries moving to green jobs is crucial. \nSkill Development \nWorkforce development programs can equip workers with the skills needed for green jobs."
+    ]
+  },
+  {
+    "question": "片段中提到的两类应对气候问题的路径分别是什么，它们各自通过什么方式产生影响？",
+    "answer": "一类是文化与教育路径：通过艺术家、科学家与行动者合作创作能吸引并教育公众的作品，并将气候教育纳入学校课程以培养未来一代；另一类是技术路径：通过高效且具成本效益的解决方案与新兴技术（如先进太阳能电池、风机设计）以及碳捕集与封存（CCS）来减少或捕获工业CO2排放。",
+    "type": "推理融合题",
+    "contexts": [
+      "thought, and inspire action. Collaborations between artists, scientists, and activists are \ncreating impactful works that engage and educate diverse audiences. \nEducational Initiatives \nClimate Education in Schools \nIntegrating climate education into school curricula is essential for preparing future",
+      "fostering empathy and connection. \nCultural Movements",
+      "efficient and cost-effective solutions. Emerging technologies, such as advanced solar cells \nand wind turbine designs, hold promise for the future. \nCarbon Capture and Storage \nCarbon capture and storage (CCS) technologies aim to capture CO2 emissions from industrial"
+    ]
+  },
+  {
+    "question": "要有效应对气候挑战并推动持续进步，片段指出需要在政策协同与技术创新上分别做什么？",
+    "answer": "在政策协同上，需要将减缓与适应策略跨部门、跨尺度整合，并加强政府机构、企业与公民社会之间的协调；在技术创新上，需要支持研发（R&D）计划以促进创新、将新技术推向市场，从而确保持续进步。",
+    "type": "推理融合题",
+    "contexts": [
+      "Policy and Governance \nIntegrated Climate Policies \nEffective climate policies integrate mitigation and adaptation strategies across sectors and \nscales. Coordination between government agencies, businesses, and civil society is essential",
+      "schooling, supporting youth leadership, and fostering a culture of sustainability. Empowered \nyouth are catalysts for positive change. \nGlobal Vision \nA shared global vision for a sustainable future inspires collective action and fosters hope.",
+      "innovation and bring new technologies to market. Supporting R&D initiatives ensures \ncontinuous progress in addressing climate challenges. \nChapter 17: Building Climate Resilience \nResilient Infrastructure \nClimate-Resilient Design"
+    ]
+  },
+  {
+    "question": "要实现可持续未来的共同全球愿景，个人与政府分别应采取哪些行动并各自为何关键？",
+    "answer": "个人应在日常生活中采取可持续实践，如减少能源消耗、尽量减少浪费、支持可再生能源并倡导气候行动；这些集体的个人行动会汇聚成更广泛的系统性改变。政府应通过对能源、交通和工业等关键部门实施减排法规（如效率标准、排放上限和污染控制），并确保执法与合规；因为只有有效执行与遵守，法规才能真正发挥减排效果。",
+    "type": "推理融合题",
+    "contexts": [
+      "schooling, supporting youth leadership, and fostering a culture of sustainability. Empowered \nyouth are catalysts for positive change. \nGlobal Vision \nA shared global vision for a sustainable future inspires collective action and fosters hope.",
+      "Taking Action \nIndividual Actions \nIndividuals can make a difference by adopting sustainable practices in their daily lives. This \nincludes reducing energy consumption, minimizing waste, supporting renewable energy, and \nadvocating for climate action. Collective individual actions contribute to broader systemic",
+      "Emission Reduction Regulations \nGovernments implement regulations to limit emissions from key sectors such as energy, \ntransportation, and industry. These regulations can include efficiency standards, emission \ncaps, and pollution controls. Enforcement and compliance are critical for their effectiveness."
+    ]
+  },
+  {
+    "question": "为什么将原住民知识纳入气候策略并在COP等国际谈判中推动原住民领导力，有助于提升气候行动的效果？",
+    "answer": "片段指出原住民知识能增强韧性与可持续性，而原住民社区处于气候行动前沿并倡导保护；同时COP作为UNFCCC最高决策机构汇聚各方以制定政策。将原住民知识与领导力带入COP等谈判，可把一线经验与决策机制结合，从而更有利于实现政策目标并提升行动效果。",
+    "type": "推理融合题",
+    "contexts": [
+      "sustained ecosystems for generations. Integrating indigenous knowledge into climate \nstrategies enhances resilience and sustainability. \nIndigenous Leadership \nIndigenous communities are at the forefront of climate action, advocating for the protection",
+      "trust and achieving policy objectives. \nInternational Climate Negotiations \nConference of the Parties (COP) \nThe Conference of the Parties (COP) is the supreme decision-making body of the United \nNations Framework Convention on Climate Change (UNFCCC). COP meetings bring",
+      "effective. Public awareness campaigns, participatory planning, and local health initiatives"
+    ]
+  },
+  {
+    "question": "气候韧性农业包括哪些做法？",
+    "answer": "包括采用增强农业系统抵御气候影响能力的做法，例如多样化作物、改善土壤健康。",
+    "type": "直接事实题",
+    "contexts": [
+      "of their lands and rights. Indigenous leaders play a crucial role in global climate movements, \nbringing attention to the impacts of climate change on their communities and promoting \nholistic solutions. Supporting indigenous leadership is vital for effective climate action. \nLand Rights and Protection",
+      "commitment. \nBy continuing to innovate, collaborate, and integrate diverse perspectives, we can address the \ncomplex and urgent challenge of climate change. Our collective efforts will determine the \nhealth and sustainability of our planet for generations to come. Together, we can create a",
+      "Innovative Adaptation Strategies \nClimate-Resilient Agriculture \nClimate-resilient agriculture involves adopting practices that enhance the ability of farming \nsystems to withstand climate impacts. This includes diversifying crops, improving soil health,"
+    ]
+  },
+  {
+    "question": "COP是什么机构的最高决策机构？",
+    "answer": "COP是《联合国气候变化框架公约》（UNFCCC）的最高决策机构。",
+    "type": "直接事实题",
+    "contexts": [
+      "adjust to changing conditions and new information. This approach is essential for managing \nthe uncertainties and complexities of climate change. Adaptive governance emphasizes \nlearning, experimentation, and stakeholder engagement. \nParticipatory Governance",
+      "trust and achieving policy objectives. \nInternational Climate Negotiations \nConference of the Parties (COP) \nThe Conference of the Parties (COP) is the supreme decision-making body of the United \nNations Framework Convention on Climate Change (UNFCCC). COP meetings bring",
+      "growth and environmental sustainability. Ensuring just transition policies support workers in \ntraditional industries moving to green jobs is crucial. \nSkill Development \nWorkforce development programs can equip workers with the skills needed for green jobs."
+    ]
+  },
+  {
+    "question": "森林在气候系统中起到什么作用？",
+    "answer": "森林作为碳汇，吸收大气中的二氧化碳（CO2）。",
+    "type": "直接事实题",
+    "contexts": [
+      "systems, and bike-sharing programs. Urban planning that prioritizes public transportation and \nnon-motorized transit is key. \nSustainable Agriculture and Land Use \nPrecision Agriculture \nPrecision agriculture uses technology to monitor and manage crop production more",
+      "technology have made natural gas more accessible, but this comes with environmental and \nhealth concerns. \nDeforestation \nForests act as carbon sinks, absorbing CO2 from the atmosphere. When trees are cut down \nfor timber or to clear land for agriculture, this stored carbon is released back into the",
+      "them a more attractive option for consumers and businesses. Infrastructure development, such \nas charging stations, is crucial for widespread EV adoption. \nHydrogen Fuel Cells \nHydrogen fuel cells generate electricity by combining hydrogen with oxygen, producing only"
+    ]
+  },
+  {
+    "question": "各国提交的NDC主要概述什么内容？",
+    "answer": "各国的气候行动计划和目标。",
+    "type": "直接事实题",
+    "contexts": [
+      "Countries submit nationally determined contributions (NDCs) outlining their climate action \nplans and targets. \nNational Strategies \nCarbon Pricing \nCarbon pricing mechanisms, such as carbon taxes and cap-and-trade systems, incentivize",
+      "uphold the rights of indigenous peoples. \nGender and Climate Change \nGendered Impacts \nClimate change affects men and women differently, often exacerbating existing gender \ninequalities. Women, particularly in developing countries, are more likely to experience the",
+      "change. This includes providing training, resources, and technical assistance to develop and \nimplement climate policies and projects. Capacity building efforts should focus on vulnerable \npopulations and regions. \nTechnology Transfer"
+    ]
+  },
+  {
+    "question": "海洋生态系统为何对气候变化高度脆弱？",
+    "answer": "因为海水温度上升、海洋酸化和洋流变化会影响海洋生物多样性，并可能导致物种迁移和繁殖周期改变，从而扰乱海洋食物网和渔业。",
+    "type": "直接事实题",
+    "contexts": [
+      "growth and environmental sustainability. Ensuring just transition policies support workers in \ntraditional industries moving to green jobs is crucial. \nSkill Development \nWorkforce development programs can equip workers with the skills needed for green jobs.",
+      "Marine Ecosystems \nMarine ecosystems are highly vulnerable to climate change. Rising sea temperatures, ocean \nacidification, and changing currents affect marine biodiversity, from coral reefs to deep-sea \nhabitats. Species migration and changes in reproductive cycles can disrupt marine food webs \nand fisheries.",
+      "rehabilitation. Engaging local communities in restoration projects ensures sustainability and \nlong-term success. \nEx-Situ Conservation \nEx-situ conservation involves protecting species outside their natural habitats, such as in"
+    ]
+  },
+  {
+    "question": "哪些举措被列为气候政策的倡议？",
+    "answer": "包括设定减排目标、投资可再生能源、推广电动汽车。",
+    "type": "直接事实题",
+    "contexts": [
+      "green building standards, and climate-resilient infrastructure. Community engagement and \nparticipatory planning are essential for successful implementation. \nCommunity-Based Conservation",
+      "arid and semi-arid regions. Droughts can lead to food and water shortages and exacerbate \nconflicts. \nFlooding \nHeavy rainfall events are becoming more common, leading to increased flooding. Urban \nareas with poor drainage and infrastructure are particularly at risk. Flood management",
+      "climate policies. Initiatives include setting emission reduction targets, investing in renewable \nenergy, and promoting electric vehicles. State and local governments also play crucial roles \nin climate action. \nChina's Climate Strategy"
+    ]
+  },
+  {
+    "question": "行为改变项目包括哪些倡议？",
+    "answer": "包括促进能源节约、可持续消费和减少废弃物的倡议。",
+    "type": "直接事实题",
+    "contexts": [
+      "Social Innovation \nBehavioral Change Programs \nPrograms that encourage behavioral change towards more sustainable lifestyles are vital for \nreducing emissions and promoting resilience. This includes initiatives that promote energy \nconservation, sustainable consumption, and waste reduction. Behavioral change programs",
+      "Understanding Climate Change \nChapter 1: Introduction to Climate Change \nClimate change refers to significant, long-term changes in the global climate. The term \n\"global climate\" encompasses the planet's overall weather patterns, including temperature,",
+      "Marine Ecosystems \nMarine ecosystems are highly vulnerable to climate change. Rising sea temperatures, ocean \nacidification, and changing currents affect marine biodiversity, from coral reefs to deep-sea \nhabitats. Species migration and changes in reproductive cycles can disrupt marine food webs \nand fisheries."
+    ]
+  },
+  {
+    "question": "文档片段是否提到“可持续金融工具的例子包括绿色债券、气候基金和影响力投资”？",
+    "answer": "是。片段明确写到“Green bonds, climate funds, and impact investing are examples of sustainable finance instruments.”",
+    "type": "反向验证题",
+    "contexts": [
+      "This vision includes a healthy planet, thriving ecosystems, and equitable societies. Working \ntogether towards this vision creates a sense of purpose and motivation. \nBy embracing these principles and taking concerted action, we can address the urgent",
+      "that strategies remain effective under changing conditions. \nCommunity Resilience \nLocal Climate Action Plans \nCommunities can develop local climate action plans to address specific risks and \nopportunities. These plans involve setting targets, implementing projects, and engaging",
+      "investment decisions. It supports projects and companies that contribute to sustainability and \nclimate goals. Green bonds, climate funds, and impact investing are examples of sustainable \nfinance instruments. \nJob Creation and Workforce Development \nGreen Jobs"
+    ]
+  },
+  {
+    "question": "UNFCCC是什么性质的文件？",
+    "answer": "UNFCCC是旨在应对气候变化的国际条约。",
+    "type": "直接事实题",
+    "contexts": [
+      "Chapter 6: Global and Local Climate Action \nInternational Collaboration \nUnited Nations Framework Convention on Climate Change (UNFCCC) \nThe UNFCCC is an international treaty aimed at addressing climate change. It provides a \nframework for negotiating specific protocols and agreements, such as the Kyoto Protocol and",
+      "resource management. \nArtificial Intelligence (AI) \nAI can analyze large datasets to optimize energy systems, predict climate impacts, and \nenhance climate resilience. Applications include smart grid management, climate modeling,",
+      "influence public opinion and policy. \nMedia and Communication \nClimate Communication"
+    ]
+  },
+  {
+    "question": "如何在满足能源需求的同时减少对河流生态的影响，并推动更公平的气候政策？",
+    "answer": "可一方面通过提升建筑、交通和工业的能源效率来降低总体能源需求，从而减少对水电等可能影响河流生态的能源依赖，并在能源开发中强调生态保护与需求平衡；另一方面通过有效倡导（游说、公共宣传、与志同道合组织结成联盟）推动采纳更具雄心且公平的气候政策。",
+    "type": "推理融合题",
+    "contexts": [
+      "healthcare professionals. Community health programs can increase resilience and \npreparedness for climate-related health risks. \nCommunity Engagement \nEngaging communities in health adaptation efforts ensures that strategies are relevant and",
+      "mature and widely used technology, although it can have environmental impacts on river \necosystems. Balancing energy needs with ecological conservation is essential. \nEnergy Efficiency \nImproving energy efficiency in buildings, transportation, and industry can significantly",
+      "essential for driving systemic change. This includes lobbying, public campaigns, and forming \ncoalitions with like-minded organizations. Effective advocacy can lead to the adoption of \nambitious and equitable climate policies. \nYouth Leadership"
+    ]
+  },
+  {
+    "question": "应对气候变化使用了哪些政策工具？",
+    "answer": "包括法规、市场化机制和自愿协议。",
+    "type": "直接事实题",
+    "contexts": [
+      "coordination across government agencies, stakeholder engagement, and regular monitoring \nand evaluation. \nPolicy Instruments \nVarious policy instruments are used to address climate change, including regulations, market-\nbased mechanisms, and voluntary agreements. Regulations set mandatory standards for",
+      "emissions and energy efficiency. Market-based mechanisms, such as carbon pricing and \nemissions trading, create economic incentives for reducing emissions. Voluntary agreements \nencourage businesses and industries to commit to sustainability goals. \nMonitoring and Enforcement",
+      "Indigenous Knowledge and Leadership \nRole of Indigenous Knowledge \nIndigenous knowledge systems offer valuable insights into sustainable land and resource \nmanagement. Indigenous practices, such as controlled burning and agroforestry, have"
+    ]
+  },
+  {
+    "question": "文档是否表明电解制氢是利用化石燃料电力从水中制氢的方法？",
+    "answer": "否。文档指出电解制氢是使用可再生电力将水分解制氢，是生成绿色氢的有前景方法。",
+    "type": "反向验证题",
+    "contexts": [
+      "Hydrogen Energy \nHydrogen energy has the potential to decarbonize sectors that are difficult to electrify, such \nas heavy industry and long-haul transport. Electrolysis, which uses renewable electricity to \nproduce hydrogen from water, is a promising method for generating green hydrogen.",
+      "effectively. Techniques include GPS-guided equipment, soil sensors, and data analytics. \nThese methods can optimize resource use, reduce emissions, and increase yields. \nAgroforestry \nAgroforestry integrates trees and shrubs into agricultural landscapes. This practice enhances",
+      "water as a byproduct. Fuel cell vehicles (FCVs) offer a clean alternative to conventional \nvehicles, particularly for heavy-duty applications like trucks and buses. Developing a robust \nhydrogen infrastructure is essential for their success. \nPublic Transportation Innovations"
+    ]
+  },
+  {
+    "question": "AI在气候相关应用中包括哪些？",
+    "answer": "包括智能电网管理和气候建模等应用。",
+    "type": "直接事实题",
+    "contexts": [
+      "resource management. \nArtificial Intelligence (AI) \nAI can analyze large datasets to optimize energy systems, predict climate impacts, and \nenhance climate resilience. Applications include smart grid management, climate modeling,",
+      "addressing global challenges, including climate change. Achieving the SDGs requires \nintegrating climate action with efforts to reduce poverty, improve health, and promote \nequality. A holistic approach ensures sustainable and inclusive development. \nResilient and Equitable World",
+      "ensuring the integrity of supply chains. Blockchain-based solutions are being explored for \nvarious climate-related applications. \nBioengineering \nBioengineering approaches, such as biochar production and algae cultivation, offer \ninnovative solutions for carbon sequestration and sustainable resource management. These"
+    ]
+  },
+  {
+    "question": "《巴黎协定》的目标是什么？",
+    "answer": "《巴黎协定》旨在限制全球变暖。",
+    "type": "直接事实题",
+    "contexts": [
+      "DAC technology and reducing costs are critical for its widespread adoption. \nChapter 16: Global Cooperation and Governance \nInternational Agreements \nParis Agreement \nThe Paris Agreement is a landmark international accord that aims to limit global warming to",
+      "governance and inclusive decision-making processes enhance policy effectiveness and public \ntrust. \nCommitment to Future Generations \nIntergenerational Equity",
+      "emission reductions by assigning a cost to carbon emissions. These policies encourage \nbusinesses and individuals to reduce their carbon footprints and invest in cleaner \ntechnologies. \nRenewable Energy Targets \nMany countries have set ambitious targets for renewable energy adoption. These targets are"
+    ]
+  },
+  {
+    "question": "文档中提到的原住民实践有哪些例子？",
+    "answer": "受控燃烧（controlled burning）和农林复合经营（agroforestry）。",
+    "type": "直接事实题",
+    "contexts": [
+      "Indigenous Knowledge and Leadership \nRole of Indigenous Knowledge \nIndigenous knowledge systems offer valuable insights into sustainable land and resource \nmanagement. Indigenous practices, such as controlled burning and agroforestry, have",
+      "emissions and energy efficiency. Market-based mechanisms, such as carbon pricing and \nemissions trading, create economic incentives for reducing emissions. Voluntary agreements \nencourage businesses and industries to commit to sustainability goals. \nMonitoring and Enforcement",
+      "innovation and bring new technologies to market. Supporting R&D initiatives ensures \ncontinuous progress in addressing climate challenges. \nChapter 17: Building Climate Resilience \nResilient Infrastructure \nClimate-Resilient Design"
+    ]
+  },
+  {
+    "question": "应对气候挑战需要哪些关键原则？",
+    "answer": "关键原则包括创新与创造力，以及跨部门、跨尺度的协作。",
+    "type": "直接事实题",
+    "contexts": [
+      "impacts of climate change. This includes studying the links between climate and health, \ndeveloping new technologies and treatments, and improving health data systems. Research",
+      "are key principles guiding this approach. Collaboration across sectors and scales is essential \nfor achieving a sustainable future. \nInnovation and Creativity \nInnovation and creativity are vital for developing new solutions to climate challenges. This",
+      "enabling environments for technology adoption. International cooperation and partnerships \nare vital for effective technology transfer. \nResearch and Development"
+    ]
+  },
+  {
+    "question": "文档是否说明海平面在过去一个世纪上升了约20厘米（8英寸），并因此威胁沿海社区和生态系统？",
+    "answer": "是。文档明确指出海平面在过去一个世纪上升了约20厘米（8英寸），并威胁沿海社区和生态系统。",
+    "type": "反向验证题",
+    "contexts": [
+      "areas are vital. \nChapter 4: Mitigation and Adaptation \nAddressing climate change requires a two-pronged approach: mitigation and adaptation. \nMitigation involves reducing or preventing the emission of greenhouse gases, while \nadaptation involves making adjustments to social, economic, and environmental practices to",
+      "sea levels. Sea levels have risen by about 20 centimeters (8 inches) in the past century, \nthreatening coastal communities and ecosystems. \nPolar Ice Melt",
+      "adjust to changing conditions and new information. This approach is essential for managing \nthe uncertainties and complexities of climate change. Adaptive governance emphasizes \nlearning, experimentation, and stakeholder engagement. \nParticipatory Governance"
+    ]
+  },
+  {
+    "question": "《巴黎协定》的目标是什么？",
+    "answer": "《巴黎协定》旨在限制全球变暖。",
+    "type": "直接事实题",
+    "contexts": [
+      "DAC technology and reducing costs are critical for its widespread adoption. \nChapter 16: Global Cooperation and Governance \nInternational Agreements \nParis Agreement \nThe Paris Agreement is a landmark international accord that aims to limit global warming to",
+      "agricultural sector's carbon footprint. \nChapter 3: Effects of Climate Change \nThe effects of climate change are already being felt around the world and are projected to \nintensify in the coming decades. These effects include: \nRising Temperatures",
+      "efficient water management, and emergency preparedness. \nHealth Adaptation Strategies \nPublic Health Infrastructure \nStrengthening public health infrastructure is vital for adapting to climate change. This \nincludes enhancing healthcare facilities, improving disease surveillance systems, and training"
+    ]
+  },
+  {
+    "question": "许多国家的可再生能源目标通常由哪些政策支持？",
+    "answer": "补贴、税收激励以及强制使用可再生能源的规定（mandates）。",
+    "type": "直接事实题",
+    "contexts": [
+      "technologies. \nRenewable Energy Targets \nMany countries have set ambitious targets for renewable energy adoption. These targets are \nsupported by policies such as subsidies, tax incentives, and mandates for renewable energy \nuse. Achieving these targets requires robust infrastructure and market development.",
+      "contributed to climate change. \nHistorical Context \nThe Earth's climate has changed throughout history. Over the past 650,000 years, there have \nbeen seven cycles of glacial advance and retreat, with the abrupt end of the last ice age about",
+      "hurricanes and floods, can cause significant economic disruption. Investing in climate action \nnow can prevent much higher costs in the future. \nSocial and Environmental Costs"
+    ]
+  },
+  {
+    "question": "要让创新项目规模化并产生广泛影响，片段指出在资金与治理、以及韧性规划上分别需要关注什么？",
+    "answer": "资金与治理方面：需要动员私人资本用于公共产品，并确保金融包容与资本获取；治理上强调采用灵活、响应式的自适应治理决策。韧性规划方面：需要通过培训、演练和制定响应计划来提升应急响应，并建立社会网络与支持系统，同时在规划中确保社会公平以照顾脆弱群体。",
+    "type": "推理融合题",
+    "contexts": [
+      "private capital for public goods and enable innovative projects to scale. Ensuring financial \ninclusion and access to capital is crucial for widespread impact. \nGovernance Innovation \nAdaptive Governance \nAdaptive governance involves flexible and responsive decision-making processes that can",
+      "arid and semi-arid regions. Droughts can lead to food and water shortages and exacerbate \nconflicts. \nFlooding \nHeavy rainfall events are becoming more common, leading to increased flooding. Urban \nareas with poor drainage and infrastructure are particularly at risk. Flood management",
+      "drills, and creating response plans. Building social networks and support systems is also \nessential for effective emergency response. \nSocial Equity \nEnsuring social equity in resilience planning addresses the needs of vulnerable populations."
+    ]
+  },
+  {
+    "question": "结合片段内容，哪两类举措分别从“经济模式”和“跨年龄合作”角度共同应对气候挑战？",
+    "answer": "经济模式上采用循环经济策略以减少环境影响并创造经济机会；跨年龄合作上开展代际协作，如导师制项目和代际合作项目等，共同应对气候挑战。",
+    "type": "推理融合题",
+    "contexts": [
+      "linear economy, which follows a take-make-dispose pattern. Circular economy strategies can \nreduce environmental impact and create economic opportunities. \nSustainable Finance \nSustainable finance integrates environmental, social, and governance (ESG) criteria into",
+      "International Agreements \nInternational climate agreements, such as the Kyoto Protocol and the Paris Agreement, set",
+      "processes are essential for meaningful engagement. \nIntergenerational Collaboration \nIntergenerational collaboration involves working together across age groups to address \nclimate challenges. This includes mentorship programs, intergenerational projects, and"
+    ]
+  },
+  {
+    "question": "个人在日常生活中可以通过哪些方式采取可持续行动？",
+    "answer": "减少能源消耗、尽量减少浪费、支持可再生能源，并倡导气候行动。",
+    "type": "直接事实题",
+    "contexts": [
+      "Taking Action \nIndividual Actions \nIndividuals can make a difference by adopting sustainable practices in their daily lives. This \nincludes reducing energy consumption, minimizing waste, supporting renewable energy, and \nadvocating for climate action. Collective individual actions contribute to broader systemic",
+      "a long time. These projects can help sequester carbon and provide new habitats for wildlife. \nStrategic planning and ecological considerations are essential for maximizing benefits. \nClimate Policy \nEffective climate policy is essential for driving large-scale change. International agreements,",
+      "schooling, supporting youth leadership, and fostering a culture of sustainability. Empowered \nyouth are catalysts for positive change. \nGlobal Vision \nA shared global vision for a sustainable future inspires collective action and fosters hope."
+    ]
+  },
+  {
+    "question": "哪些能源储存技术被提到对可再生能源至关重要？",
+    "answer": "电池和抽水蓄能（pumped hydro storage）。",
+    "type": "直接事实题",
+    "contexts": [
+      "growth and environmental sustainability. Ensuring just transition policies support workers in \ntraditional industries moving to green jobs is crucial. \nSkill Development \nWorkforce development programs can equip workers with the skills needed for green jobs.",
+      "energy storage systems are expanding the potential of renewable energy. Continued research \nand development are essential for scaling these technologies. \nEnergy Storage \nEnergy storage technologies, such as batteries and pumped hydro storage, are crucial for",
+      "Cultural Transformations \nCultural values and norms influence how societies respond to climate change. Promoting a \nculture of sustainability, resilience, and stewardship can foster long-term climate action. \nEngaging artists, storytellers, and community leaders in climate conversations can help shift"
+    ]
+  },
+  {
+    "question": "减少排放和污染会通过降低哪些疾病来改善公共健康？",
+    "answer": "通过减少呼吸系统疾病和心血管疾病来改善公共健康。",
+    "type": "直接事实题",
+    "contexts": [
+      "Health Benefits \nReducing emissions and pollution improves public health by decreasing respiratory and \ncardiovascular diseases. Cleaner air and water contribute to overall well-being and reduce \nhealthcare costs. Healthier environments support more active lifestyles and community well-\nbeing. \nEcosystem Services",
+      "and sustainable transportation initiatives. Local leadership is crucial for tailoring solutions to \nspecific contexts and engaging communities in climate action.",
+      "Cultural Transformations \nCultural values and norms influence how societies respond to climate change. Promoting a \nculture of sustainability, resilience, and stewardship can foster long-term climate action. \nEngaging artists, storytellers, and community leaders in climate conversations can help shift"
+    ]
+  },
+  {
+    "question": "结合片段，若要同时降低电力与农业的温室气体排放，应分别优先减少哪种能源使用并改进哪类农业投入？",
+    "answer": "电力领域应优先减少燃煤发电（煤是最碳密集的化石燃料且是CO2主要来源）；农业领域应改进合成化肥的使用（其会释放强效温室气体一氧化二氮），可通过精准农业或有机/环保化肥等方式减排。",
+    "type": "推理融合题",
+    "contexts": [
+      "Coal is the most carbon-intensive fossil fuel, and its use for electricity generation is a major \nsource of CO2 emissions. Despite a decline in some regions, coal remains a significant \nenergy source globally. It is mined extensively in countries like China, India, and the United",
+      "area of innovation. Examples include high-performance insulation materials, lightweight \ncomposites for transportation, and sustainable building materials. These innovations \ncontribute to energy savings and lower carbon footprints. \nSocial Innovation \nBehavioral Change Programs",
+      "Fertilizers \nThe use of synthetic fertilizers in agriculture releases nitrous oxide, a potent greenhouse gas. \nPractices such as precision farming and organic fertilizers can mitigate these emissions. The \ndevelopment of eco-friendly fertilizers and farming techniques is essential for reducing the"
+    ]
+  },
+  {
+    "question": "文档是否提到“投资可持续交通基础设施对减少碳足迹并不重要”？",
+    "answer": "否。文档明确指出“对可持续交通基础设施的投资对减少碳足迹至关重要”。",
+    "type": "反向验证题",
+    "contexts": [
+      "Transportation Efficiency \nImproving the fuel efficiency of vehicles, promoting public transportation, and supporting \nelectric vehicles can reduce emissions from the transportation sector. Investments in \nsustainable transport infrastructure are vital for reducing carbon footprints. \nIndustrial Efficiency",
+      "path forward requires courage, commitment, and collaboration, but the rewards are \nimmense—a thriving planet and a prosperous future for generations to come. \nChapter 13: Climate Change and Social Justice \nClimate Justice \nUnderstanding Climate Justice",
+      "informed actions to protect our planet for future generations. Global cooperation, innovation, \nand commitment are key to addressing this pressing challenge. \n \nChapter 5: The Role of Technology in Climate Change \nMitigation \nAdvanced Renewable Energy Solutions \nNext-Generation Solar Technologies"
+    ]
+  },
+  {
+    "question": "文段中提到的两项技术分别如何帮助减少能耗并推动气候行动？",
+    "answer": "物联网通过让照明系统和家电根据人员占用与使用模式自动调整运行、并支持预测性维护与资源高效管理来降低能耗；可再生能源技术通过加大研发投入、扩展可再生能源等方式推动气候行动。",
+    "type": "推理融合题",
+    "contexts": [
+      "lighting systems, and appliances can adjust their operation based on occupancy and usage \npatterns, reducing energy consumption. IoT also enables predictive maintenance and efficient \nresource management. \nArtificial Intelligence (AI)",
+      "and storage, and sustainable agriculture. Collaboration between governments, industries, and \nacademia is essential for fostering innovation. \nRenewable Energy Technology \nInvesting in research and development of renewable energy technologies can lead to more",
+      "in climate action. \nChina's Climate Strategy \nChina, the world's largest emitter, has set ambitious targets to peak CO2 emissions before \n2030 and achieve carbon neutrality by 2060. China's strategy includes expanding renewable"
+    ]
+  },
+  {
+    "question": "文段指出女性在气候变化中更易受影响的原因是什么，且应如何应对？",
+    "answer": "女性因在农业、水资源收集和照护等角色而更易受到气候变化的不利影响；应通过有针对性的干预来应对这些性别化影响，并赋权女性在气候行动中发挥领导作用以推动变革。",
+    "type": "推理融合题",
+    "contexts": [
+      "adverse effects of climate change due to their roles in agriculture, water collection, and \ncaregiving. Addressing these gendered impacts requires targeted interventions. \nWomen's Leadership \nEmpowering women as leaders in climate action can drive transformative change. Women",
+      "and resources, and supporting climate action in developing countries. Collective action \nstrengthens global resilience and ensures a more sustainable future. \nInterdisciplinary Approaches \nInterdisciplinary approaches integrate diverse perspectives and expertise to address climate",
+      "often use social marketing, education, and incentives to influence actions. \nCommunity-Based Solutions"
+    ]
+  },
+  {
+    "question": "参与式治理会增强哪些方面？",
+    "answer": "参与式治理会增强透明度、问责制和包容性。",
+    "type": "直接事实题",
+    "contexts": [
+      "governance. \nPublic-Private Partnerships \nCollaborations between the public and private sectors can accelerate climate action. Public-\nprivate partnerships (PPPs) can leverage resources, expertise, and innovation to implement",
+      "multiple industries. \nSustainable Transportation \nElectric Vehicles \nElectric vehicles (EVs) produce zero tailpipe emissions and can be powered by renewable \nenergy. Advances in battery technology are extending EV range and reducing costs, making",
+      "Participatory Governance \nParticipatory governance involves actively engaging citizens and stakeholders in decision-\nmaking processes. This approach enhances transparency, accountability, and inclusivity. \nParticipatory governance can take various forms, such as citizen assemblies, participatory"
+    ]
+  },
+  {
+    "question": "为什么提升工业能效与推动地方气候行动可以相互促进实现可持续目标？",
+    "answer": "地方政府与社区通过城市规划、公共交通改善和社区保护等举措推动气候行动并提升公众参与；同时工业端通过升级设备、优化流程与余热回收提高能效，从而减少排放并降低运营成本。两者分别从社会治理与产业减排两端共同降低排放、增强行动效果，因此能相互促进并更接近可持续目标。",
+    "type": "推理融合题",
+    "contexts": [
+      "resilient, equitable, and thriving world.",
+      "Local Initiatives \nLocal governments and communities play a crucial role in climate action. Local initiatives \ncan include urban planning, public transportation improvements, and community-based \nconservation. Grassroots movements and public awareness campaigns are also important for",
+      "Industrial Efficiency \nEnhancing the energy efficiency of industrial processes and equipment can reduce emissions \nand lower operating costs. This includes upgrading machinery, optimizing production \nprocesses, and recovering waste heat. Innovations in industrial practices are key to achieving \nsustainability goals."
+    ]
+  },
+  {
+    "question": "结合片段，若目标是在气候行动中同时减少能耗并提升生态系统对人类与生物多样性的支撑能力，应分别采用哪两类技术/方法？",
+    "answer": "减少能耗可采用物联网（IoT）让照明系统和家电根据占用与使用模式自动调节并进行预测性维护；提升生态系统支撑能力应采取基于生态系统的气候行动，即保护与恢复生态系统以增强其水过滤、授粉和气候调节等服务。",
+    "type": "推理融合题",
+    "contexts": [
+      "are vital for effective technology transfer. \nResearch and Development \nInvesting in research and development (R&D) accelerates the discovery of new climate \nsolutions. Collaboration between governments, academia, and the private sector can drive",
+      "lighting systems, and appliances can adjust their operation based on occupancy and usage \npatterns, reducing energy consumption. IoT also enables predictive maintenance and efficient \nresource management. \nArtificial Intelligence (AI)",
+      "Healthy ecosystems provide services such as water filtration, pollination, and climate \nregulation. Protecting and restoring ecosystems enhances their ability to support human life \nand biodiversity. Ecosystem-based approaches to climate action can deliver multiple benefits."
+    ]
+  },
+  {
+    "question": "参与式治理通过什么方式提升透明度、问责性和包容性？",
+    "answer": "通过积极让公民和利益相关者参与决策过程来提升透明度、问责性和包容性。",
+    "type": "直接事实题",
+    "contexts": [
+      "Participatory Governance \nParticipatory governance involves actively engaging citizens and stakeholders in decision-\nmaking processes. This approach enhances transparency, accountability, and inclusivity. \nParticipatory governance can take various forms, such as citizen assemblies, participatory",
+      "climate resilience. MDBs are increasingly integrating climate considerations into their \ninvestment portfolios. \nCapacity Building and Technology Transfer \nCapacity Building \nCapacity building enhances the ability of countries and communities to address climate",
+      "Healthy ecosystems provide services such as water filtration, pollination, and climate \nregulation. Protecting and restoring ecosystems enhances their ability to support human life \nand biodiversity. Ecosystem-based approaches to climate action can deliver multiple benefits."
+    ]
+  },
+  {
+    "question": "COP在UNFCCC中是什么机构？",
+    "answer": "COP是《联合国气候变化框架公约》(UNFCCC)的最高决策机构。",
+    "type": "直接事实题",
+    "contexts": [
+      "trust and achieving policy objectives. \nInternational Climate Negotiations \nConference of the Parties (COP) \nThe Conference of the Parties (COP) is the supreme decision-making body of the United \nNations Framework Convention on Climate Change (UNFCCC). COP meetings bring",
+      "land management into policies and programs is essential for climate resilience. \nCoastal Protection \nProtecting and restoring coastal ecosystems, such as mangroves, salt marshes, and seagrasses, \nreduces the impacts of sea level rise and storm surges. These ecosystems act as natural",
+      "building knowledge. Schools, colleges, and universities can incorporate climate science, \nsustainability, and environmental ethics into their programs. Educating the next generation \nfosters informed and engaged citizens. \nTeacher Training"
+    ]
+  },
+  {
+    "question": "文段中提到的两类应对生态与可持续发展的做法分别是什么，它们各自主要作用是什么？",
+    "answer": "两类做法是社区教育与再生农业。社区教育通过研讨会、讲座和公共活动在地方层面提升公众意识并促进行动；再生农业通过作物轮作等做法恢复土壤健康，并带来提升生物多样性、改善土壤健康和固碳等效果，是单一种植的可持续替代方案。",
+    "type": "推理融合题",
+    "contexts": [
+      "distributions, and impacting ecosystem functions. Forests, grasslands, and deserts are \nexperiencing shifts in plant and animal species composition. These changes can lead to a loss \nof biodiversity and disrupt ecological balance. \nMarine Ecosystems",
+      "teachers' knowledge and skills. Supportive networks and communities of practice enable the \nsharing of ideas and experiences. \nCommunity Education \nCommunity education initiatives raise awareness and promote action at the local level. \nWorkshops, seminars, and public events can engage diverse audiences and encourage",
+      "biodiversity, improves soil health, and sequesters carbon. It offers a sustainable alternative to \nconventional monoculture farming. \nRegenerative Agriculture \nRegenerative agriculture focuses on restoring soil health through practices like crop rotation,"
+    ]
+  },
+  {
+    "question": "DAC技术的作用是什么？",
+    "answer": "DAC技术可直接从大气中去除CO2，从而提供实现负排放的一种方式。",
+    "type": "直接事实题",
+    "contexts": [
+      "developing new technologies and treatments, and improving health data systems. Research \ninforms evidence-based policies and interventions. \nChapter 11: Education and Advocacy \nClimate Education \nCurriculum Development \nIntegrating climate change into educational curricula is essential for raising awareness and",
+      "carbon utilization technologies is advancing, with potential applications in various industries. \nDirect Air Capture (DAC) \nDAC technology removes CO2 directly from the atmosphere, offering a way to achieve \nnegative emissions. The captured CO2 can be stored or used in various applications. Scaling",
+      "areas that were not previously forested. \nReforestation Projects \nReforestation projects aim to restore degraded lands and increase forest cover. These projects \ncan provide additional benefits, such as biodiversity conservation and improved water"
+    ]
+  },
+  {
+    "question": "油主要用于什么用途？",
+    "answer": "油主要用于交通燃料，如汽油和柴油。",
+    "type": "直接事实题",
+    "contexts": [
+      "driving change at the local level. \nResearch and Innovation \nContinuous research and innovation are vital for developing new technologies and strategies \nto combat climate change. This includes advancements in renewable energy, carbon capture",
+      "States, contributing significantly to their energy supplies and CO2 footprints. \nOil \nOil is used primarily for transportation fuels, such as gasoline and diesel. The combustion of \noil products releases significant amounts of CO2 and other pollutants, contributing to climate",
+      "efficient water management, and emergency preparedness. \nHealth Adaptation Strategies \nPublic Health Infrastructure \nStrengthening public health infrastructure is vital for adapting to climate change. This \nincludes enhancing healthcare facilities, improving disease surveillance systems, and training"
+    ]
+  },
+  {
+    "question": "结合文段，哪些方式能让青年更有效推动气候行动，并且技术上有哪些手段可提升气候行动的透明度与问责？",
+    "answer": "通过教育、导师指导和领导力机会赋能青年，可让他们更有效推动气候行动；在技术手段上，可利用区块链提升透明度与问责，例如用于追踪碳信用、核验可再生能源交易等。",
+    "type": "推理融合题",
+    "contexts": [
+      "Youth Leadership \nYouth are powerful advocates for climate action. Empowering young people through \neducation, mentorship, and leadership opportunities enables them to drive change. Youth-led \ninitiatives, such as school strikes for climate, demonstrate the potential of young voices to",
+      "impact of their choices. \nChapter 15: Climate Change and Technology \nClean Energy Technologies \nSolar and Wind Energy \nAdvancements in solar and wind energy technologies have made these sources more efficient \nand cost-effective. Innovations such as bifacial solar panels, floating wind turbines, and",
+      "agriculture. These technologies can also improve disaster response and resource management. \nBlockchain for Climate Action \nBlockchain technology can enhance transparency and accountability in climate action efforts. \nIt can be used for tracking carbon credits, verifying renewable energy transactions, and"
+    ]
+  },
+  {
+    "question": "文段是否提到生态系统修复项目包括“沙漠治理”？",
+    "answer": "没有。文段提到的生态系统修复项目包括重新造林、湿地修复和珊瑚礁修复。",
+    "type": "反向验证题",
+    "contexts": [
+      "protection, carbon sequestration, and habitat provision. Ecosystem restoration projects can \ninvolve reforestation, wetland rehabilitation, and coral reef restoration. Engaging local \ncommunities in restoration efforts ensures sustainability. \nSustainable Land Management",
+      "path forward requires courage, commitment, and collaboration, but the rewards are \nimmense—a thriving planet and a prosperous future for generations to come. \nChapter 13: Climate Change and Social Justice \nClimate Justice \nUnderstanding Climate Justice",
+      "Youth Leadership \nYouth are powerful advocates for climate action. Empowering young people through \neducation, mentorship, and leadership opportunities enables them to drive change. Youth-led \ninitiatives, such as school strikes for climate, demonstrate the potential of young voices to"
+    ]
+  },
+  {
+    "question": "片段中提到哪些农业相关排放源会产生甲烷或氧化亚氮，且可通过哪些创新来减缓？",
+    "answer": "反刍动物（如牛、羊）在消化过程中会产生甲烷；粪便管理也会导致甲烷和氧化亚氮排放。可通过牲畜饲料创新与废弃物（粪便）管理创新来帮助减缓这些排放。",
+    "type": "推理融合题",
+    "contexts": [
+      "and resources, and supporting climate action in developing countries. Collective action \nstrengthens global resilience and ensures a more sustainable future. \nInterdisciplinary Approaches \nInterdisciplinary approaches integrate diverse perspectives and expertise to address climate",
+      "Ruminant animals, such as cows and sheep, produce methane during digestion. Manure \nmanagement practices also contribute to methane and nitrous oxide emissions. Innovations in \nlivestock feeding and waste management can help mitigate these emissions. \nRice Cultivation",
+      "informed actions to protect our planet for future generations. Global cooperation, innovation, \nand commitment are key to addressing this pressing challenge. \n \nChapter 5: The Role of Technology in Climate Change \nMitigation \nAdvanced Renewable Energy Solutions \nNext-Generation Solar Technologies"
+    ]
+  },
+  {
+    "question": "社区保护项目通常让居民参与保护和恢复哪些自然资源？",
+    "answer": "森林、湿地和沿海地区等自然资源。",
+    "type": "直接事实题",
+    "contexts": [
+      "Local communities are often on the front lines of climate impacts and can be powerful agents \nof change. Community-based conservation projects involve residents in protecting and \nrestoring natural resources, such as forests, wetlands, and coastal areas. These projects \nenhance local resilience and biodiversity.",
+      "Biodiversity in Climate Policy \nIncorporating biodiversity considerations into climate policies enhances their effectiveness. \nProtecting and restoring ecosystems can contribute to climate mitigation and adaptation",
+      "degradation, and decreased availability of natural resources. Addressing these issues requires \nintegrated, equitable solutions. \nBenefits of Climate Action \nEconomic Opportunities \nInvesting in renewable energy, energy efficiency, and sustainable practices creates jobs and"
+    ]
+  },
+  {
+    "question": "文档是否提到“风力发电技术（如海上风电）”的新进展？",
+    "answer": "没有。片段只提到太阳能技术的新进展（如钙钛矿太阳能电池和太阳能涂料），未提及风力发电或海上风电。",
+    "type": "反向验证题",
+    "contexts": [
+      "environmental hazards, including those exacerbated by climate change. Addressing \nenvironmental racism involves identifying and mitigating the sources of pollution and \nensuring that all communities have access to clean air, water, and safe living conditions. \nInclusive Policies",
+      "New advancements in solar technology, such as perovskite solar cells and solar paint, \npromise higher efficiency and lower costs. These innovations could significantly enhance the \nadoption of solar energy globally, making it a more viable option for a broader range of",
+      "empower communities to take action. Building social cohesion and support networks \nenhances community resilience. \nClimate-Smart Healthcare \nIntegrating climate considerations into healthcare planning and operations can reduce \nvulnerabilities. This includes designing climate-resilient healthcare facilities, promoting"
+    ]
+  },
+  {
+    "question": "要提升社区对洪水、飓风和热浪等气候相关紧急事件的韧性，片段提到应采取哪些准备措施？",
+    "answer": "通过开展应急准备来增强韧性，包括建立早期预警系统等社区层面的准备行动。",
+    "type": "推理融合题",
+    "contexts": [
+      "stakeholders. Community-based approaches ensure that actions are relevant and inclusive. \nEmergency Preparedness \nPreparing for climate-related emergencies, such as floods, hurricanes, and heatwaves, \nenhances community resilience. This includes developing early warning systems, conducting",
+      "challenge of climate change and build a sustainable, resilient, and equitable world for all. The \npath forward requires courage, commitment, and collaboration, but the rewards are",
+      "efforts are focused on improving energy storage, grid integration, and smart technologies. \nCarbon Sequestration Technologies \nInnovative carbon sequestration technologies capture and store CO2 emissions from \nindustrial processes and power plants. These technologies include bioenergy with carbon"
+    ]
+  },
+  {
+    "question": "青年参与气候行动为什么对长期可持续性很重要？",
+    "answer": "因为青年为气候运动带来能量、创造力和紧迫感。",
+    "type": "直接事实题",
+    "contexts": [
+      "Intergenerational Dialogue \nYouth Engagement \nEngaging youth in climate action is critical for long-term sustainability. Youth bring energy, \ncreativity, and a sense of urgency to climate movements. Providing platforms for youth \nvoices, supporting youth-led initiatives, and involving young people in decision-making",
+      "Resilient Infrastructure \nClimate-Resilient Design \nDesigning infrastructure to withstand climate impacts is crucial for resilience. This includes \nusing materials and construction methods that are durable and adaptable to changing",
+      "Biodiversity in Climate Policy \nIncorporating biodiversity considerations into climate policies enhances their effectiveness. \nProtecting and restoring ecosystems can contribute to climate mitigation and adaptation"
+    ]
+  },
+  {
+    "question": "导致近期气候变化的主要原因是什么？",
+    "answer": "大气中温室气体浓度的增加。",
+    "type": "直接事实题",
+    "contexts": [
+      "Chapter 2: Causes of Climate Change \nGreenhouse Gases \nThe primary cause of recent climate change is the increase in greenhouse gases in the \natmosphere. Greenhouse gases, such as carbon dioxide (CO2), methane (CH4), and nitrous",
+      "efforts are focused on improving energy storage, grid integration, and smart technologies. \nCarbon Sequestration Technologies \nInnovative carbon sequestration technologies capture and store CO2 emissions from \nindustrial processes and power plants. These technologies include bioenergy with carbon",
+      "Taking Action \nIndividual Actions \nIndividuals can make a difference by adopting sustainable practices in their daily lives. This \nincludes reducing energy consumption, minimizing waste, supporting renewable energy, and \nadvocating for climate action. Collective individual actions contribute to broader systemic"
+    ]
+  },
+  {
+    "question": "文档是否表明“异地保护”是在物种自然栖息地内进行的？",
+    "answer": "否。文档说明异地保护是在物种自然栖息地之外进行，例如在动物园、植物园和种子库中保护物种。",
+    "type": "反向验证题",
+    "contexts": [
+      "conditions. Resilient infrastructure reduces the risk of damage and ensures the continued \nprovision of essential services. \nGreen Infrastructure \nGreen infrastructure, such as parks, wetlands, and green roofs, enhances urban resilience by",
+      "long-term success. \nEx-Situ Conservation \nEx-situ conservation involves protecting species outside their natural habitats, such as in \nzoos, botanical gardens, and seed banks. These efforts can preserve genetic diversity, support \nbreeding programs, and facilitate reintroduction into the wild. Ex-situ conservation",
+      "processes are essential for meaningful engagement. \nIntergenerational Collaboration \nIntergenerational collaboration involves working together across age groups to address \nclimate challenges. This includes mentorship programs, intergenerational projects, and"
+    ]
+  },
+  {
+    "question": "各国提交什么文件来概述其气候行动计划？",
+    "answer": "各国提交“国家自主贡献”（NDCs）来概述其气候行动计划。",
+    "type": "直接事实题",
+    "contexts": [
+      "well below 2 degrees Celsius above pre-industrial levels, with efforts to limit the increase to \n1.5 degrees Celsius. Countries submit nationally determined contributions (NDCs) outlining \ntheir climate action plans. Regular reviews and updates of NDCs are essential for meeting the \nagreement's goals.",
+      "fosters informed and engaged citizens. \nTeacher Training \nProviding training and resources for educators helps them effectively teach about climate \nchange. Professional development programs, workshops, and online courses can enhance",
+      "Encouraging sustainable lifestyles, reducing consumption, and promoting circular economy \npractices can significantly reduce emissions. Public campaigns and educational initiatives \nplay crucial roles in driving these behavioral shifts. \nCultural Transformations"
+    ]
+  },
+  {
+    "question": "农林复合经营（Agroforestry）将什么整合进农业景观？",
+    "answer": "将树木和灌木整合进农业景观。",
+    "type": "直接事实题",
+    "contexts": [
+      "effectively. Techniques include GPS-guided equipment, soil sensors, and data analytics. \nThese methods can optimize resource use, reduce emissions, and increase yields. \nAgroforestry \nAgroforestry integrates trees and shrubs into agricultural landscapes. This practice enhances",
+      "protection, carbon sequestration, and habitat provision. Ecosystem restoration projects can \ninvolve reforestation, wetland rehabilitation, and coral reef restoration. Engaging local \ncommunities in restoration efforts ensures sustainability. \nSustainable Land Management",
+      "change. \nCommunity Initiatives \nCommunities can lead climate action through local projects and initiatives. This includes \ncreating green spaces, promoting sustainable transportation, supporting local food systems, \nand enhancing resilience. Community-led efforts build social cohesion and drive local \nsustainability."
+    ]
+  },
+  {
+    "question": "要实现全球气候行动并同时把捕获的CO2变废为宝，片段提出了哪两类关键做法？",
+    "answer": "一是向发展中国家进行气候友好技术转移（共享知识、提供资金支持等）以推动全球气候行动；二是开展碳利用，将捕获的CO2用于生产建筑材料、合成燃料等产品，从而减少排放并创造价值。",
+    "type": "推理融合题",
+    "contexts": [
+      "began at the end of the last ice age, human societies flourished, but the industrial era has seen \nunprecedented changes. \nModern Observations \nModern scientific observations indicate a rapid increase in global temperatures, sea levels,",
+      "populations and regions. \nTechnology Transfer \nTransferring climate-friendly technologies to developing countries is essential for global \nclimate action. This involves sharing knowledge, providing financial support, and creating",
+      "Captured CO2 can be used to produce building materials, synthetic fuels, and other products. \nThis process not only reduces emissions but also creates value from waste CO2. Research \ninto carbon utilization technologies is expanding rapidly, with promising applications in \nmultiple industries."
+    ]
+  },
+  {
+    "question": "文档片段是否提到“核能是可再生能源并具有大规模部署潜力”？",
+    "answer": "否。片段提到“可再生能源来源并具有大规模部署潜力”的是海上风电（offshore wind），并未提到核能。",
+    "type": "反向验证题",
+    "contexts": [
+      "Taking Action \nIndividual Actions \nIndividuals can make a difference by adopting sustainable practices in their daily lives. This",
+      "cover cropping, and reduced tillage. Healthy soils store more carbon and support resilient",
+      "renewable energy sources and has significant potential for large-scale deployment. Offshore \nwind farms offer substantial opportunities for expansion. \nHydroelectric Power \nHydroelectric power generates electricity by harnessing the energy of flowing water. It is a"
+    ]
+  },
+  {
+    "question": "片段是否提到“伐木和土地利用变化会减缓气候变化”？",
+    "answer": "否。片段明确说“伐木和土地利用变化……促成（contribute to）气候变化”。",
+    "type": "反向验证题",
+    "contexts": [
+      "This includes training in renewable energy technologies, sustainable farming practices, and \nenvironmental management. Investing in education and vocational training supports \neconomic resilience and adaptation. \nEconomic Resilience",
+      "crucial role in sequestering carbon. Logging and land-use changes in these regions contribute \nto climate change. These forests are vital for regulating the Earth's climate and supporting \nindigenous communities and wildlife. \nAgriculture",
+      "climate resilience. MDBs are increasingly integrating climate considerations into their \ninvestment portfolios. \nCapacity Building and Technology Transfer \nCapacity Building \nCapacity building enhances the ability of countries and communities to address climate"
+    ]
+  },
+  {
+    "question": "为什么气候行动既要强调对后代的责任，又要推动水资源管理与农业支持？",
+    "answer": "因为人类活动强化了温室效应并导致气候变暖，威胁未来的可持续性；强调对后代的责任促使做出保护环境的长期决策，而有效水资源管理与为农民提供培训、资源和技术等支持能提升在气候变化下的供水可靠性与农业韧性，从而落实这种长期承诺。",
+    "type": "推理融合题",
+    "contexts": [
+      "Legacy and Responsibility \nRecognizing the responsibility to future generations is a fundamental aspect of climate action. \nThis involves making decisions that protect the environment and ensure a sustainable future. \nPromoting a sense of stewardship and legacy encourages long-term thinking and \ncommitment.",
+      "oxide (N2O), trap heat from the sun, creating a \"greenhouse effect.\" This effect is essential \nfor life on Earth, as it keeps the planet warm enough to support life. However, human \nactivities have intensified this natural process, leading to a warmer climate. \nFossil Fuels",
+      "and using water-efficient irrigation techniques. Supporting farmers with training, resources, \nand technology is crucial for resilience. \nWater Management \nEffective water management strategies ensure reliable water supplies under changing climate"
+    ]
+  },
+  {
+    "question": "若要同时提升资源利用效率并增强气候韧性，片段中分别建议采用哪两类做法？",
+    "answer": "资源利用效率方面建议采用循环经济模式，通过再利用、回收和再制造来减少浪费并提高效率；气候韧性方面建议将原住民土地管理知识纳入政策与项目，并保护与恢复红树林、盐沼和海草等海岸生态系统以减轻海平面上升和风暴潮影响。",
+    "type": "推理融合题",
+    "contexts": [
+      "technologies, and promoting sustainable practices. \nCircular Economy \nThe circular economy model minimizes waste and maximizes resource efficiency by \npromoting reuse, recycling, and remanufacturing. This approach contrasts with the traditional",
+      "Indigenous Knowledge and Leadership \nRole of Indigenous Knowledge \nIndigenous knowledge systems offer valuable insights into sustainable land and resource \nmanagement. Indigenous practices, such as controlled burning and agroforestry, have",
+      "land management into policies and programs is essential for climate resilience. \nCoastal Protection \nProtecting and restoring coastal ecosystems, such as mangroves, salt marshes, and seagrasses, \nreduces the impacts of sea level rise and storm surges. These ecosystems act as natural"
+    ]
+  },
+  {
+    "question": "要实现净零排放并培养知情参与的公民，片段分别指出需要扩大哪些技术、以及教育机构应在课程中纳入哪些内容？",
+    "answer": "片段指出，实现净零排放需要扩大生物能源碳捕集与封存（BECCS）、直接空气捕集和矿物碳化等技术；而学校、学院和大学应在课程中纳入气候科学、可持续性与环境伦理，以培养知情且积极参与的公民。",
+    "type": "推理融合题",
+    "contexts": [
+      "resilient, equitable, and thriving world.",
+      "capture and storage (BECCS), direct air capture, and mineral carbonation. Scaling up these \ntechnologies is essential for achieving net-zero emissions. \nAdvanced Materials \nDeveloping advanced materials that enhance energy efficiency and reduce emissions is a key",
+      "building knowledge. Schools, colleges, and universities can incorporate climate science, \nsustainability, and environmental ethics into their programs. Educating the next generation \nfosters informed and engaged citizens. \nTeacher Training"
+    ]
+  },
+  {
+    "question": "过去一个世纪海平面上升了大约多少？",
+    "answer": "大约20厘米（8英寸）。",
+    "type": "直接事实题",
+    "contexts": [
+      "adjust to changing conditions and new information. This approach is essential for managing \nthe uncertainties and complexities of climate change. Adaptive governance emphasizes \nlearning, experimentation, and stakeholder engagement. \nParticipatory Governance",
+      "sea levels. Sea levels have risen by about 20 centimeters (8 inches) in the past century, \nthreatening coastal communities and ecosystems. \nPolar Ice Melt",
+      "influence public opinion and policy. \nMedia and Communication \nClimate Communication"
+    ]
+  },
+  {
+    "question": "建立和管理保护区对保护生物多样性有什么作用？",
+    "answer": "它对保护生物多样性至关重要，保护区为物种提供避难所、帮助维持生态系统服务，并提供相关机会。",
+    "type": "直接事实题",
+    "contexts": [
+      "amphibians, are particularly at risk. \nConservation Strategies \nProtected Areas \nEstablishing and managing protected areas is crucial for conserving biodiversity. These areas \nprovide refuges for species, help maintain ecosystem services, and offer opportunities for",
+      "devastating impacts on communities, economies, and ecosystems. \nHurricanes and Typhoons \nWarmer ocean temperatures can intensify hurricanes and typhoons, leading to more \ndestructive storms. Coastal regions are at heightened risk of storm surge and flooding. Early",
+      "accelerate climate solutions. \nConsumer Choices \nConsumers have the power to influence business practices through their purchasing decisions. \nSupporting sustainable products and companies encourages businesses to adopt greener \npractices. Consumer awareness campaigns can educate the public on the environmental"
+    ]
+  },
+  {
+    "question": "为什么将生态系统保护修复与CO2捕集利用结合，可能同时带来减排与社会经济收益？",
+    "answer": "保护和恢复生态系统可增强其水过滤、授粉和气候调节等服务能力，生态系统为基础的气候行动还能带来多重效益；同时，将捕集的CO2用于生产建材、合成燃料等产品可减少排放并把废CO2转化为价值。两者结合因此既提升生态与人类福祉，又通过减排和产品化利用带来经济收益。",
+    "type": "推理融合题",
+    "contexts": [
+      "Healthy ecosystems provide services such as water filtration, pollination, and climate \nregulation. Protecting and restoring ecosystems enhances their ability to support human life \nand biodiversity. Ecosystem-based approaches to climate action can deliver multiple benefits.",
+      "Captured CO2 can be used to produce building materials, synthetic fuels, and other products. \nThis process not only reduces emissions but also creates value from waste CO2. Research \ninto carbon utilization technologies is expanding rapidly, with promising applications in \nmultiple industries.",
+      "with principles of justice and fairness. \nEducation and Empowerment \nEducating and empowering young people equips them with the knowledge and skills to \ntackle climate challenges. This includes integrating climate education into all levels of"
+    ]
+  },
+  {
+    "question": "第20章的标题是什么？",
+    "answer": "Climate Change and Innovation（气候变化与创新）。",
+    "type": "直接事实题",
+    "contexts": [
+      "and innovation to develop and implement comprehensive climate solutions. Building \nnetworks and alliances strengthens climate resilience and sustainability. \nChapter 20: Climate Change and Innovation \nTechnological Innovation \nRenewable Energy Innovations",
+      "addressing global challenges, including climate change. Achieving the SDGs requires \nintegrating climate action with efforts to reduce poverty, improve health, and promote \nequality. A holistic approach ensures sustainable and inclusive development. \nResilient and Equitable World",
+      "the urgency and impacts of climate change. Media coverage can also hold policymakers and \nbusinesses accountable. \nPublic Engagement \nPublic engagement initiatives, such as citizen science projects, forums, and dialogues, \nencourage active participation in climate action. These initiatives provide platforms for"
+    ]
+  },
+  {
+    "question": "文档提到哪些太阳能技术新进展？",
+    "answer": "钙钛矿太阳能电池（perovskite solar cells）和太阳能涂料（solar paint）。",
+    "type": "直接事实题",
+    "contexts": [
+      "growth and environmental sustainability. Ensuring just transition policies support workers in \ntraditional industries moving to green jobs is crucial. \nSkill Development \nWorkforce development programs can equip workers with the skills needed for green jobs.",
+      "New advancements in solar technology, such as perovskite solar cells and solar paint, \npromise higher efficiency and lower costs. These innovations could significantly enhance the \nadoption of solar energy globally, making it a more viable option for a broader range of",
+      "reduces the impacts of sea level rise and storm surges. These ecosystems act as natural \nbarriers, protecting coastal communities and infrastructure. Coastal protection measures \nshould combine natural and engineered solutions."
+    ]
+  },
+  {
+    "question": "如何通过文化与公众行为层面的手段间接缓解气候变化对海洋生态系统（如珊瑚礁与渔业）的冲击？",
+    "answer": "可借助媒体与艺术提升公众对气候变化的认知与态度（如通过电影、文学、音乐、视觉艺术唤起关注并促进行动），并通过公共宣传与教育推动可持续生活方式：减少消费、推广循环经济，从而显著降低排放；减排有助于减缓海温上升、海洋酸化与洋流变化等压力，进而降低对海洋生物多样性、食物网与渔业的扰动。",
+    "type": "推理融合题",
+    "contexts": [
+      "tactics, direct action, and grassroots organizing to drive change. \nMedia and Arts \nThe media and arts sectors have significant influence on public perceptions and attitudes \ntowards climate change. Films, literature, music, and visual arts can raise awareness, provoke",
+      "Encouraging sustainable lifestyles, reducing consumption, and promoting circular economy \npractices can significantly reduce emissions. Public campaigns and educational initiatives \nplay crucial roles in driving these behavioral shifts. \nCultural Transformations",
+      "Marine Ecosystems \nMarine ecosystems are highly vulnerable to climate change. Rising sea temperatures, ocean \nacidification, and changing currents affect marine biodiversity, from coral reefs to deep-sea \nhabitats. Species migration and changes in reproductive cycles can disrupt marine food webs \nand fisheries."
+    ]
+  },
+  {
+    "question": "要实现“韧性且公平的世界”和SDGs，片段强调需要采取什么综合性做法？",
+    "answer": "需要以整体性方式把气候行动与减贫、改善健康和促进平等相结合，并通过承诺、创新与集体努力（包括代际间知识经验分享）来增强集体能力与韧性，从而实现可持续且包容的发展。",
+    "type": "推理融合题",
+    "contexts": [
+      "Resilient and Equitable World \nA resilient and equitable world is one where all communities can thrive despite climate \nchallenges. This vision includes healthy ecosystems, sustainable economies, and social \njustice. Achieving this vision requires commitment, innovation, and collective effort.",
+      "dialogue forums. Sharing knowledge and experiences between generations enhances \ncollective capacity and resilience.",
+      "addressing global challenges, including climate change. Achieving the SDGs requires \nintegrating climate action with efforts to reduce poverty, improve health, and promote \nequality. A holistic approach ensures sustainable and inclusive development. \nResilient and Equitable World"
+    ]
+  },
+  {
+    "question": "文档中提到的“公平韧性策略”与“协作平台”分别通过什么机制共同促进气候行动并指向可持续未来？",
+    "answer": "公平韧性策略通过为边缘群体提供资源、支持与机会来促进社会凝聚并减少差距；协作平台通过为多元行动者提供知识共享与协调合作的空间来促进气候行动。两者结合，一方面降低社会不平等、增强社会基础，另一方面提升跨主体协同效率，从而共同推动气候行动并迈向可持续未来。",
+    "type": "推理融合题",
+    "contexts": [
+      "This includes providing resources, support, and opportunities for marginalized groups. \nEquitable resilience strategies promote social cohesion and reduce disparities. \nNature-Based Solutions \nEcosystem Restoration \nRestoring degraded ecosystems enhances their ability to provide services such as flood",
+      "budgeting, and co-management of natural resources. \nCollaborative Platforms \nCollaborative platforms facilitate coordination and cooperation among diverse actors working \non climate action. These platforms provide spaces for sharing knowledge, building",
+      "sustainable future."
+    ]
+  },
+  {
+    "question": "文档是否表明过去一个世纪气候变化主要由自然因素导致？",
+    "answer": "否。片段指出过去一个世纪人类活动，尤其是燃烧化石燃料和森林砍伐，显著促成了气候变化。",
+    "type": "反向验证题",
+    "contexts": [
+      "precipitation, and wind patterns, over an extended period. Over the past century, human \nactivities, particularly the burning of fossil fuels and deforestation, have significantly \ncontributed to climate change. \nHistorical Context",
+      "Chapter 19: Climate Change and Policy \nPolicy Development and Implementation \nNational Climate Policies \nCountries around the world are developing and implementing national climate policies to \naddress climate change. These policies set emission reduction targets, promote renewable",
+      "path forward requires courage, commitment, and collaboration, but the rewards are \nimmense—a thriving planet and a prosperous future for generations to come. \nChapter 13: Climate Change and Social Justice \nClimate Justice \nUnderstanding Climate Justice"
+    ]
+  },
+  {
+    "question": "应对气候变化需要什么样的解决方案？",
+    "answer": "需要综合且公平的解决方案。",
+    "type": "直接事实题",
+    "contexts": [
+      "commitment. \nBy continuing to innovate, collaborate, and integrate diverse perspectives, we can address the \ncomplex and urgent challenge of climate change. Our collective efforts will determine the \nhealth and sustainability of our planet for generations to come. Together, we can create a",
+      "degradation, and decreased availability of natural resources. Addressing these issues requires \nintegrated, equitable solutions. \nBenefits of Climate Action \nEconomic Opportunities \nInvesting in renewable energy, energy efficiency, and sustainable practices creates jobs and",
+      "innovation and bring new technologies to market. Supporting R&D initiatives ensures \ncontinuous progress in addressing climate challenges. \nChapter 17: Building Climate Resilience \nResilient Infrastructure \nClimate-Resilient Design"
+    ]
+  },
+  {
+    "question": "文档片段中提到的可再生能源来源有哪些？",
+    "answer": "风能、太阳能和水力发电。",
+    "type": "直接事实题",
+    "contexts": [
+      "of their lands and rights. Indigenous leaders play a crucial role in global climate movements, \nbringing attention to the impacts of climate change on their communities and promoting \nholistic solutions. Supporting indigenous leadership is vital for effective climate action. \nLand Rights and Protection",
+      "minimize the damage caused by climate change. \nRenewable Energy \nTransitioning to renewable energy sources, such as wind, solar, and hydroelectric power, is \ncrucial for reducing greenhouse gas emissions. These sources produce little to no emissions \nand are sustainable in the long term. \nSolar Power",
+      "investment decisions. It supports projects and companies that contribute to sustainability and \nclimate goals. Green bonds, climate funds, and impact investing are examples of sustainable \nfinance instruments. \nJob Creation and Workforce Development \nGreen Jobs"
+    ]
+  },
+  {
+    "question": "区块链技术在气候行动中可以用于哪些具体用途？",
+    "answer": "用于跟踪碳信用、验证可再生能源交易，并提升气候行动的透明度与问责性。",
+    "type": "反向验证题",
+    "contexts": [
+      "champions strengthens the movement. \nEmpowerment and Agency \nEmpowering individuals and communities to take action fosters a sense of agency and \nresponsibility. Providing education, resources, and support enables people to make \nmeaningful contributions to climate solutions. Collective empowerment drives systemic",
+      "agriculture. These technologies can also improve disaster response and resource management. \nBlockchain for Climate Action \nBlockchain technology can enhance transparency and accountability in climate action efforts. \nIt can be used for tracking carbon credits, verifying renewable energy transactions, and",
+      "and biodiversity. These regions are often cleared for agriculture, logging, and mining, leading \nto habitat loss and species extinction. \nBoreal Forests \nBoreal forests, found in the northern regions of North America, Europe, and Asia, also play a"
+    ]
+  },
+  {
+    "question": "氢燃料电池通过什么方式发电？",
+    "answer": "通过将氢与氧结合来发电。",
+    "type": "直接事实题",
+    "contexts": [
+      "challenges. This includes collaboration between scientists, policymakers, businesses, and \ncommunities. Interdisciplinary research and solutions are more holistic and effective. \nCitizen Science \nCitizen science involves engaging the public in scientific research and data collection. This",
+      "them a more attractive option for consumers and businesses. Infrastructure development, such \nas charging stations, is crucial for widespread EV adoption. \nHydrogen Fuel Cells \nHydrogen fuel cells generate electricity by combining hydrogen with oxygen, producing only",
+      "This includes providing resources, support, and opportunities for marginalized groups."
+    ]
+  },
+  {
+    "question": "应对气候变化为什么需要全球合作？",
+    "answer": "因为气候变化具有跨境性质，全球合作对解决这一问题至关重要。",
+    "type": "直接事实题",
+    "contexts": [
+      "for comprehensive climate action. Policies must be flexible and responsive to evolving \nscientific knowledge and socio-economic conditions. \nInternational Cooperation \nGlobal cooperation is crucial for addressing the transboundary nature of climate change.",
+      "and innovation to develop and implement comprehensive climate solutions. Building \nnetworks and alliances strengthens climate resilience and sustainability. \nChapter 20: Climate Change and Innovation \nTechnological Innovation \nRenewable Energy Innovations",
+      "processes are essential for meaningful engagement. \nIntergenerational Collaboration \nIntergenerational collaboration involves working together across age groups to address \nclimate challenges. This includes mentorship programs, intergenerational projects, and"
+    ]
+  },
+  {
+    "question": "哪些人群在高温相关健康风险中尤其脆弱？",
+    "answer": "老年人、儿童和户外工作者。",
+    "type": "直接事实题",
+    "contexts": [
+      "such as heat exhaustion and heatstroke. Vulnerable populations, including the elderly, \nchildren, and outdoor workers, are particularly at risk. Heat mitigation strategies, such as \ncooling centers and public health campaigns, are essential. \nVector-Borne Diseases",
+      "11,700 years ago marking the beginning of the modern climate era and human civilization. \nMost of these climate changes are attributed to very small variations in Earth's orbit that \nchange the amount of solar energy our planet receives. During the Holocene epoch, which",
+      "impacts. This includes designing resilient infrastructure, enhancing green spaces, and \npromoting sustainable transportation. Engaging residents in resilience planning fosters \ncommunity ownership and action. \nChapter 18: Moving Forward Together \nCollective Action \nGlobal Collaboration"
+    ]
+  },
+  {
+    "question": "农业通过哪些来源的甲烷排放促进气候变化？",
+    "answer": "通过牲畜、稻田以及使用合成肥料产生的甲烷排放。",
+    "type": "直接事实题",
+    "contexts": [
+      "and storage, and sustainable agriculture. Collaboration between governments, industries, and \nacademia is essential for fostering innovation. \nRenewable Energy Technology \nInvesting in research and development of renewable energy technologies can lead to more",
+      "indigenous communities and wildlife. \nAgriculture \nAgriculture contributes to climate change through methane emissions from livestock, rice \npaddies, and the use of synthetic fertilizers. Methane is a potent greenhouse gas with a much \nhigher heat-trapping capability than CO2, albeit in smaller quantities.",
+      "This includes providing resources, support, and opportunities for marginalized groups. \nEquitable resilience strategies promote social cohesion and reduce disparities. \nNature-Based Solutions \nEcosystem Restoration \nRestoring degraded ecosystems enhances their ability to provide services such as flood"
+    ]
+  },
+  {
+    "question": "为什么在气候政策中纳入生物多样性，并结合保护与恢复生态系统，有助于实现净零排放目标？",
+    "answer": "因为将生物多样性纳入气候政策能提升政策有效性，而保护与恢复生态系统可同时促进气候减缓与适应；这些作用叠加可增强实现净零排放的整体能力，并可与碳利用等新兴技术共同支撑净零目标。",
+    "type": "推理融合题",
+    "contexts": [
+      "dialogue forums. Sharing knowledge and experiences between generations enhances \ncollective capacity and resilience.",
+      "Biodiversity in Climate Policy \nIncorporating biodiversity considerations into climate policies enhances their effectiveness. \nProtecting and restoring ecosystems can contribute to climate mitigation and adaptation",
+      "an emerging technology with the potential to play a significant role in achieving net-zero \nemissions. \nCarbon Utilization"
+    ]
+  },
+  {
+    "question": "哪些可再生能源技术的创新正在使可再生能源更高效且更具成本竞争力？",
+    "answer": "太阳能、风能和生物能源方面的创新。",
+    "type": "直接事实题",
+    "contexts": [
+      "emission reductions by assigning a cost to carbon emissions. These policies encourage \nbusinesses and individuals to reduce their carbon footprints and invest in cleaner \ntechnologies. \nRenewable Energy Targets \nMany countries have set ambitious targets for renewable energy adoption. These targets are",
+      "to changing conditions and recover from disruptions. \nSustainable Business Practices \nCorporate Responsibility \nBusinesses play a significant role in addressing climate change through corporate social \nresponsibility (CSR) initiatives. This includes reducing emissions, enhancing energy",
+      "Technological Innovation \nRenewable Energy Innovations \nContinuous advancements in renewable energy technologies are critical for reducing \ngreenhouse gas emissions. Innovations in solar power, wind energy, and bioenergy are \nmaking renewable energy more efficient and cost-competitive. Research and development"
+    ]
+  },
+  {
+    "question": "直接空气捕集（DAC）技术是从哪里去除二氧化碳？",
+    "answer": "从大气中直接去除CO2。",
+    "type": "直接事实题",
+    "contexts": [
+      "Carbon Capture and Utilization \nDirect Air Capture \nDirect air capture (DAC) technology involves removing CO2 directly from the atmosphere. \nThe captured CO2 can be stored underground or used in various industrial processes. DAC is",
+      "includes technological advancements, policy innovations, and creative approaches to \neducation and communication. Fostering a culture of innovation supports continuous \nimprovement and adaptation. \nGlobal Solidarity \nGlobal solidarity and cooperation are fundamental for addressing the global challenge of",
+      "and storage, and sustainable agriculture. Collaboration between governments, industries, and \nacademia is essential for fostering innovation. \nRenewable Energy Technology \nInvesting in research and development of renewable energy technologies can lead to more"
+    ]
+  },
+  {
+    "question": "赋能个人和社区采取行动能培养什么？",
+    "answer": "能培养一种能动性和责任感。",
+    "type": "直接事实题",
+    "contexts": [
+      "champions strengthens the movement. \nEmpowerment and Agency \nEmpowering individuals and communities to take action fosters a sense of agency and \nresponsibility. Providing education, resources, and support enables people to make \nmeaningful contributions to climate solutions. Collective empowerment drives systemic",
+      "and using water-efficient irrigation techniques. Supporting farmers with training, resources, \nand technology is crucial for resilience. \nWater Management \nEffective water management strategies ensure reliable water supplies under changing climate",
+      "Biodiversity in Climate Policy \nIncorporating biodiversity considerations into climate policies enhances their effectiveness."
+    ]
+  },
+  {
+    "question": "文档是否说明过去65万年地球气候一直稳定不变？",
+    "answer": "否。文档明确指出地球气候在历史上发生过变化，过去65万年经历了七次冰川推进与退却循环。",
+    "type": "反向验证题",
+    "contexts": [
+      "contributed to climate change. \nHistorical Context \nThe Earth's climate has changed throughout history. Over the past 650,000 years, there have \nbeen seven cycles of glacial advance and retreat, with the abrupt end of the last ice age about",
+      "goals. Policies should promote synergies between biodiversity conservation and climate \naction. \nChapter 10: Climate Change and Human Health \nHealth Impacts \nHeat-Related Illnesses \nRising temperatures and more frequent heatwaves increase the risk of heat-related illnesses,",
+      "such as heat exhaustion and heatstroke. Vulnerable populations, including the elderly, \nchildren, and outdoor workers, are particularly at risk. Heat mitigation strategies, such as \ncooling centers and public health campaigns, are essential. \nVector-Borne Diseases"
+    ]
+  },
+  {
+    "question": "热浪对哪些方面构成风险？",
+    "answer": "对人类健康、农业和基础设施构成风险。",
+    "type": "直接事实题",
+    "contexts": [
+      "sources and store them underground. These technologies are critical for reducing emissions \nfrom hard-to-abate sectors and achieving net-zero targets. \nSustainable Agriculture \nInnovations in sustainable agriculture can help reduce emissions, enhance food security, and",
+      "significant increases than others. \nHeatwaves \nHeatwaves are becoming more frequent and severe, posing risks to human health, agriculture, \nand infrastructure. Cities are particularly vulnerable due to the \"urban heat island\" effect.",
+      "protection, carbon sequestration, and habitat provision. Ecosystem restoration projects can \ninvolve reforestation, wetland rehabilitation, and coral reef restoration. Engaging local \ncommunities in restoration efforts ensures sustainability. \nSustainable Land Management"
+    ]
+  },
+  {
+    "question": "文段提到的三类措施如何共同促进减排并推动更可持续的系统？",
+    "answer": "通过对碳排放定价促使企业和个人减少碳足迹并投资清洁技术；设定可再生能源采用目标推动能源结构转向可再生；同时在农业与建筑/交通等领域采用可持续做法与能效提升（如农林复合、精准/再生农业、节能电器与保温、更省油车辆）来降低排放并增强系统韧性。",
+    "type": "推理融合题",
+    "contexts": [
+      "emission reductions by assigning a cost to carbon emissions. These policies encourage \nbusinesses and individuals to reduce their carbon footprints and invest in cleaner \ntechnologies. \nRenewable Energy Targets \nMany countries have set ambitious targets for renewable energy adoption. These targets are",
+      "protect ecosystems. Practices such as agroforestry, precision farming, and regenerative \nagriculture offer pathways to a more sustainable and resilient food system. \nBy understanding the causes, effects, and potential solutions to climate change, we can take",
+      "reduce emissions. This includes using energy-efficient appliances, improving insulation, and \ndeveloping more fuel-efficient vehicles. \nBuilding Efficiency"
+    ]
+  },
+  {
+    "question": "社区如何通过本地项目推动气候行动？",
+    "answer": "通过创建绿地、推广可持续交通、支持本地食物系统并增强韧性等本地项目和倡议来推动气候行动。",
+    "type": "直接事实题",
+    "contexts": [
+      "change. \nCommunity Initiatives \nCommunities can lead climate action through local projects and initiatives. This includes \ncreating green spaces, promoting sustainable transportation, supporting local food systems, \nand enhancing resilience. Community-led efforts build social cohesion and drive local \nsustainability.",
+      "ensuring the integrity of supply chains. Blockchain-based solutions are being explored for \nvarious climate-related applications. \nBioengineering \nBioengineering approaches, such as biochar production and algae cultivation, offer \ninnovative solutions for carbon sequestration and sustainable resource management. These",
+      "investment decisions. It supports projects and companies that contribute to sustainability and \nclimate goals. Green bonds, climate funds, and impact investing are examples of sustainable \nfinance instruments. \nJob Creation and Workforce Development \nGreen Jobs"
+    ]
+  },
+  {
+    "question": "适应性治理强调哪些方面？",
+    "answer": "适应性治理强调学习、实验和利益相关者参与。",
+    "type": "直接事实题",
+    "contexts": [
+      "adjust to changing conditions and new information. This approach is essential for managing \nthe uncertainties and complexities of climate change. Adaptive governance emphasizes \nlearning, experimentation, and stakeholder engagement. \nParticipatory Governance",
+      "systems, and bike-sharing programs. Urban planning that prioritizes public transportation and \nnon-motorized transit is key. \nSustainable Agriculture and Land Use \nPrecision Agriculture \nPrecision agriculture uses technology to monitor and manage crop production more",
+      "Freshwater Ecosystems \nFreshwater ecosystems, including rivers, lakes, and wetlands, are affected by changes in \nprecipitation patterns, temperature, and water flow. These changes can lead to altered water \nquality, habitat loss, and reduced biodiversity. Freshwater species, including fish and"
+    ]
+  },
+  {
+    "question": "将气候友好技术转移到发展中国家对什么至关重要？",
+    "answer": "对全球气候行动至关重要。",
+    "type": "直接事实题",
+    "contexts": [
+      "building knowledge. Schools, colleges, and universities can incorporate climate science, \nsustainability, and environmental ethics into their programs. Educating the next generation \nfosters informed and engaged citizens. \nTeacher Training",
+      "populations and regions. \nTechnology Transfer \nTransferring climate-friendly technologies to developing countries is essential for global \nclimate action. This involves sharing knowledge, providing financial support, and creating",
+      "resource management. \nArtificial Intelligence (AI) \nAI can analyze large datasets to optimize energy systems, predict climate impacts, and \nenhance climate resilience. Applications include smart grid management, climate modeling,"
+    ]
+  },
+  {
+    "question": "要实现将升温控制在远低于2℃并努力限制到1.5℃的目标，文段指出各国需要采取什么机制性做法，并结合哪些知识与价值导向来支撑长期成效？",
+    "answer": "各国需提交并定期审查、更新其国家自主贡献（NDCs）以推动实现控温目标；同时应借鉴原住民知识体系在可持续土地与资源管理上的经验（如控制燃烧、农林复合），并以对未来世代负责的价值导向，形成环境守护、社会公平与全球团结的长期遗产。",
+    "type": "推理融合题",
+    "contexts": [
+      "well below 2 degrees Celsius above pre-industrial levels, with efforts to limit the increase to \n1.5 degrees Celsius. Countries submit nationally determined contributions (NDCs) outlining \ntheir climate action plans. Regular reviews and updates of NDCs are essential for meeting the \nagreement's goals.",
+      "Indigenous Knowledge and Leadership \nRole of Indigenous Knowledge \nIndigenous knowledge systems offer valuable insights into sustainable land and resource \nmanagement. Indigenous practices, such as controlled burning and agroforestry, have",
+      "Legacy for Future Generations \nOur actions today shape the world for future generations. Ensuring a sustainable and resilient \nplanet is our responsibility to future generations. By working together, we can create a legacy \nof environmental stewardship, social equity, and global solidarity."
+    ]
+  },
+  {
+    "question": "文档中提到的国际气候协定有哪些？",
+    "answer": "京都议定书和巴黎协定。",
+    "type": "直接事实题",
+    "contexts": [
+      "Chapter 19: Climate Change and Policy \nPolicy Development and Implementation \nNational Climate Policies \nCountries around the world are developing and implementing national climate policies to \naddress climate change. These policies set emission reduction targets, promote renewable",
+      "to changing conditions and recover from disruptions. \nSustainable Business Practices \nCorporate Responsibility \nBusinesses play a significant role in addressing climate change through corporate social \nresponsibility (CSR) initiatives. This includes reducing emissions, enhancing energy",
+      "International Agreements \nInternational climate agreements, such as the Kyoto Protocol and the Paris Agreement, set \ntargets and frameworks for reducing greenhouse gas emissions globally. Cooperation and \ncommitment from all countries are necessary for achieving climate goals. \nNational Policies"
+    ]
+  },
+  {
+    "question": "文档是否提到“捕获的CO2只能用于发电”？",
+    "answer": "否。文档提到捕获的CO2可用于生产建筑材料、合成燃料和其他产品，并未说只能用于发电。",
+    "type": "反向验证题",
+    "contexts": [
+      "teachers' knowledge and skills. Supportive networks and communities of practice enable the \nsharing of ideas and experiences. \nCommunity Education \nCommunity education initiatives raise awareness and promote action at the local level. \nWorkshops, seminars, and public events can engage diverse audiences and encourage",
+      "Participatory Governance \nParticipatory governance involves actively engaging citizens and stakeholders in decision-",
+      "Captured CO2 can be used to produce building materials, synthetic fuels, and other products. \nThis process not only reduces emissions but also creates value from waste CO2. Research \ninto carbon utilization technologies is expanding rapidly, with promising applications in \nmultiple industries."
+    ]
+  },
+  {
+    "question": "欧洲绿色协议的目标是什么？",
+    "answer": "使欧洲在2050年前成为第一个气候中和的大陆。",
+    "type": "直接事实题",
+    "contexts": [
+      "different elevations. During periods of high electricity demand, water is released from the \nupper reservoir to generate electricity. This method provides a large-scale, long-duration \nstorage solution. \nCarbon Capture and Utilization \nDirect Air Capture",
+      "evolving role in climate protection. \nRegional and National Initiatives \nEuropean Green Deal \nThe European Green Deal is an ambitious plan to make Europe the first climate-neutral \ncontinent by 2050. It includes measures to reduce emissions, promote clean energy, and",
+      "Cultural Transformations \nCultural values and norms influence how societies respond to climate change. Promoting a \nculture of sustainability, resilience, and stewardship can foster long-term climate action. \nEngaging artists, storytellers, and community leaders in climate conversations can help shift"
+    ]
+  },
+  {
+    "question": "文档中提到的新型气候行动融资模式有哪些例子？",
+    "answer": "绿色债券、影响力投资和众筹。",
+    "type": "直接事实题",
+    "contexts": [
+      "Policy and Governance \nIntegrated Climate Policies \nEffective climate policies integrate mitigation and adaptation strategies across sectors and \nscales. Coordination between government agencies, businesses, and civil society is essential",
+      "own solutions fosters ownership and sustainability. \nInnovative Financing Models \nNew financing models are emerging to support climate action and sustainable development. \nExamples include green bonds, impact investing, and crowdfunding. These models mobilize",
+      "Chapter 6: Global and Local Climate Action \nInternational Collaboration \nUnited Nations Framework Convention on Climate Change (UNFCCC) \nThe UNFCCC is an international treaty aimed at addressing climate change. It provides a \nframework for negotiating specific protocols and agreements, such as the Kyoto Protocol and"
+    ]
+  },
+  {
+    "question": "预防和控制中被认为关键的是什么？",
+    "answer": "综合虫害管理和疾病监测。",
+    "type": "直接事实题",
+    "contexts": [
+      "Integrated pest management and disease surveillance are critical for prevention and control. \nRespiratory and Cardiovascular Diseases \nAir pollution, exacerbated by climate change, contributes to respiratory and cardiovascular",
+      "reduce emissions. This includes using energy-efficient appliances, improving insulation, and \ndeveloping more fuel-efficient vehicles.",
+      "agriculture. These solutions provide multiple benefits, such as carbon sequestration, flood \nprotection, and habitat creation. \nClimate-Resilient Conservation \nConservation strategies must account for climate change impacts to be effective. This"
+    ]
+  },
+  {
+    "question": "在气候政策与治理中，若要让保护工作在变化条件下仍有效并兼顾减缓与适应，应同时采取哪两类做法？",
+    "answer": "一是采用自适应管理实践以确保保护工作在变化条件下仍有效；二是制定跨部门、跨尺度整合减缓与适应的气候政策，并通过政府机构、企业与公民社会的协调来落实。",
+    "type": "推理融合题",
+    "contexts": [
+      "includes identifying climate refugia, areas less affected by climate change, and prioritizing \nthem for protection. Adaptive management practices ensure that conservation efforts remain \neffective under changing conditions. \nBiodiversity in Climate Policy",
+      "processes are essential for meaningful engagement. \nIntergenerational Collaboration \nIntergenerational collaboration involves working together across age groups to address \nclimate challenges. This includes mentorship programs, intergenerational projects, and",
+      "Policy and Governance \nIntegrated Climate Policies \nEffective climate policies integrate mitigation and adaptation strategies across sectors and \nscales. Coordination between government agencies, businesses, and civil society is essential"
+    ]
+  },
+  {
+    "question": "热浪对哪些方面构成风险？",
+    "answer": "对人类健康、农业和基础设施构成风险。",
+    "type": "直接事实题",
+    "contexts": [
+      "tactics, direct action, and grassroots organizing to drive change. \nMedia and Arts \nThe media and arts sectors have significant influence on public perceptions and attitudes \ntowards climate change. Films, literature, music, and visual arts can raise awareness, provoke",
+      "climate policies. Initiatives include setting emission reduction targets, investing in renewable",
+      "significant increases than others. \nHeatwaves \nHeatwaves are becoming more frequent and severe, posing risks to human health, agriculture, \nand infrastructure. Cities are particularly vulnerable due to the \"urban heat island\" effect."
+    ]
+  },
+  {
+    "question": "要把全球变暖控制在远低于工业化前水平2℃，文段指出需要哪些治理与政策层面的配合？",
+    "answer": "需要通过国际协议（如《巴黎协定》）设定控温目标，并在治理层面强化国际机构与协议、共享技术与知识、向发展中国家提供资金支持；同时依靠国家和地方政策落实减缓与适应策略。",
+    "type": "推理融合题",
+    "contexts": [
+      "efficient and cost-effective solutions. Emerging technologies, such as advanced solar cells \nand wind turbine designs, hold promise for the future. \nCarbon Capture and Storage \nCarbon capture and storage (CCS) technologies aim to capture CO2 emissions from industrial",
+      "Strengthening international institutions and agreements, sharing technology and knowledge, \nand providing financial support to developing countries are key components of global climate \ngovernance. \nPublic-Private Partnerships",
+      "such as the Paris Agreement, aim to limit global warming to well below 2 degrees Celsius \nabove pre-industrial levels. National and local policies also play a critical role in \nimplementing mitigation and adaptation strategies. \nInternational Agreements"
+    ]
+  },
+  {
+    "question": "若一国既参与《巴黎协定》减排，又大规模砍伐森林用于农业扩张，这两者对其实现气候目标的影响如何综合判断？",
+    "answer": "《巴黎协定》要求各国合作并承诺减少温室气体排放；但森林是碳汇，砍伐会把原本储存的碳释放回大气，增加CO2。因而即使参与并承诺减排，持续大规模毁林会抵消甚至削弱减排成效，使实现气候目标更困难。",
+    "type": "推理融合题",
+    "contexts": [
+      "International Agreements \nInternational climate agreements, such as the Kyoto Protocol and the Paris Agreement, set \ntargets and frameworks for reducing greenhouse gas emissions globally. Cooperation and \ncommitment from all countries are necessary for achieving climate goals. \nNational Policies",
+      "improve solar panel efficiency due to the cooling effect of water. \nOffshore Wind Farms \nOffshore wind farms have the potential to generate vast amounts of electricity. They are \ntypically located far from shore, where winds are stronger and more consistent. Innovations",
+      "technology have made natural gas more accessible, but this comes with environmental and \nhealth concerns. \nDeforestation \nForests act as carbon sinks, absorbing CO2 from the atmosphere. When trees are cut down \nfor timber or to clear land for agriculture, this stored carbon is released back into the"
+    ]
+  },
+  {
+    "question": "现代科学观测表明全球温度和海平面出现了什么变化？",
+    "answer": "现代科学观测表明全球温度和海平面快速上升。",
+    "type": "直接事实题",
+    "contexts": [
+      "began at the end of the last ice age, human societies flourished, but the industrial era has seen \nunprecedented changes. \nModern Observations \nModern scientific observations indicate a rapid increase in global temperatures, sea levels,",
+      "Inclusive Policies \nInclusive climate policies consider the needs and voices of all affected populations. This",
+      "populations and regions. \nTechnology Transfer \nTransferring climate-friendly technologies to developing countries is essential for global \nclimate action. This involves sharing knowledge, providing financial support, and creating"
+    ]
+  },
+  {
+    "question": "文档中提到的青年气候行动运动例子是什么？",
+    "answer": "Fridays for Future。",
+    "type": "直接事实题",
+    "contexts": [
+      "emissions and energy efficiency. Market-based mechanisms, such as carbon pricing and \nemissions trading, create economic incentives for reducing emissions. Voluntary agreements \nencourage businesses and industries to commit to sustainability goals. \nMonitoring and Enforcement",
+      "energy, improving energy efficiency, and investing in low-carbon technologies. International \ncooperation and domestic policy alignment are key to achieving these goals. \nGlobal Climate Finance \nGreen Climate Fund \nThe Green Climate Fund (GCF) supports climate mitigation and adaptation projects in",
+      "cultural perceptions. \nYouth Engagement \nYouth are vital stakeholders in climate action. Empowering young people through education, \nactivism, and leadership opportunities can drive transformative change. Youth movements, \nsuch as Fridays for Future, demonstrate the power of young voices in advocating for a"
+    ]
+  },
+  {
+    "question": "协作平台在气候行动中起什么作用？",
+    "answer": "协作平台促进从事气候行动的多元参与者之间的协调与合作，并提供分享知识、建立合作的空间。",
+    "type": "直接事实题",
+    "contexts": [
+      "budgeting, and co-management of natural resources. \nCollaborative Platforms \nCollaborative platforms facilitate coordination and cooperation among diverse actors working \non climate action. These platforms provide spaces for sharing knowledge, building",
+      "hurricanes and floods, can cause significant economic disruption. Investing in climate action \nnow can prevent much higher costs in the future. \nSocial and Environmental Costs",
+      "economic resilience and adaptation. \nEconomic Resilience \nBuilding economic resilience involves creating diverse and sustainable economies that can \nwithstand climate impacts. This includes supporting small businesses, fostering innovation,"
+    ]
+  },
+  {
+    "question": "结合“对后代的责任”和“气候韧性保护”，为什么气候行动需要长期思维并在保护策略中纳入气候变化影响？",
+    "answer": "因为对未来世代负责意味着要做出能保护环境、确保可持续未来的决策，这要求以“传承与守护”的视角进行长期思考与持续承诺；而保护策略若不把气候变化带来的影响纳入考量就难以有效，因此需要将气候变化影响整合进保护与管理中以实现长期有效的环境保护。",
+    "type": "推理融合题",
+    "contexts": [
+      "Legacy and Responsibility \nRecognizing the responsibility to future generations is a fundamental aspect of climate action. \nThis involves making decisions that protect the environment and ensure a sustainable future. \nPromoting a sense of stewardship and legacy encourages long-term thinking and \ncommitment.",
+      "agriculture. These solutions provide multiple benefits, such as carbon sequestration, flood \nprotection, and habitat creation. \nClimate-Resilient Conservation \nConservation strategies must account for climate change impacts to be effective. This",
+      "contributed to climate change. \nHistorical Context \nThe Earth's climate has changed throughout history. Over the past 650,000 years, there have \nbeen seven cycles of glacial advance and retreat, with the abrupt end of the last ice age about"
+    ]
+  },
+  {
+    "question": "该片段中提到的碳利用技术如何同时实现减排与增强经济韧性？",
+    "answer": "通过捕集CO2并将其用于生产建筑材料、合成燃料等产品，把“废CO2”转化为有价值的产出，从而减少排放；同时这些新产品与相关产业应用可带来经济价值与就业机会，进而提升经济韧性。",
+    "type": "推理融合题",
+    "contexts": [
+      "support sustainable agriculture and biodiversity. The deal also aims to create jobs and \nenhance economic resilience. \nUnited States Climate Action \nThe United States has committed to rejoining the Paris Agreement and advancing domestic",
+      "coordination across government agencies, stakeholder engagement, and regular monitoring \nand evaluation. \nPolicy Instruments \nVarious policy instruments are used to address climate change, including regulations, market-\nbased mechanisms, and voluntary agreements. Regulations set mandatory standards for",
+      "Captured CO2 can be used to produce building materials, synthetic fuels, and other products. \nThis process not only reduces emissions but also creates value from waste CO2. Research \ninto carbon utilization technologies is expanding rapidly, with promising applications in \nmultiple industries."
+    ]
+  },
+  {
+    "question": "文档是否说明“适应”是通过减少或阻止温室气体排放来应对气候变化？",
+    "answer": "否。文档指出减少或阻止温室气体排放属于“减缓（mitigation）”，而“适应（adaptation）”是对社会、经济和环境实践进行调整。",
+    "type": "反向验证题",
+    "contexts": [
+      "areas are vital. \nChapter 4: Mitigation and Adaptation \nAddressing climate change requires a two-pronged approach: mitigation and adaptation. \nMitigation involves reducing or preventing the emission of greenhouse gases, while \nadaptation involves making adjustments to social, economic, and environmental practices to",
+      "emission reductions by assigning a cost to carbon emissions. These policies encourage \nbusinesses and individuals to reduce their carbon footprints and invest in cleaner \ntechnologies. \nRenewable Energy Targets \nMany countries have set ambitious targets for renewable energy adoption. These targets are",
+      "area of innovation. Examples include high-performance insulation materials, lightweight \ncomposites for transportation, and sustainable building materials. These innovations \ncontribute to energy savings and lower carbon footprints. \nSocial Innovation \nBehavioral Change Programs"
+    ]
+  },
+  {
+    "question": "煤炭被描述为哪种类型的化石燃料？",
+    "answer": "煤炭是碳强度最高的化石燃料。",
+    "type": "直接事实题",
+    "contexts": [
+      "Resilient and Equitable World \nA resilient and equitable world is one where all communities can thrive despite climate \nchallenges. This vision includes healthy ecosystems, sustainable economies, and social \njustice. Achieving this vision requires commitment, innovation, and collective effort.",
+      "drills, and creating response plans. Building social networks and support systems is also \nessential for effective emergency response. \nSocial Equity \nEnsuring social equity in resilience planning addresses the needs of vulnerable populations.",
+      "Coal is the most carbon-intensive fossil fuel, and its use for electricity generation is a major \nsource of CO2 emissions. Despite a decline in some regions, coal remains a significant \nenergy source globally. It is mined extensively in countries like China, India, and the United"
+    ]
+  },
+  {
+    "question": "哪些市场化机制能为减排创造经济激励？",
+    "answer": "碳定价和排放交易。",
+    "type": "直接事实题",
+    "contexts": [
+      "champions strengthens the movement. \nEmpowerment and Agency \nEmpowering individuals and communities to take action fosters a sense of agency and \nresponsibility. Providing education, resources, and support enables people to make \nmeaningful contributions to climate solutions. Collective empowerment drives systemic",
+      "emissions and energy efficiency. Market-based mechanisms, such as carbon pricing and \nemissions trading, create economic incentives for reducing emissions. Voluntary agreements \nencourage businesses and industries to commit to sustainability goals. \nMonitoring and Enforcement",
+      "Encouraging sustainable lifestyles, reducing consumption, and promoting circular economy \npractices can significantly reduce emissions. Public campaigns and educational initiatives \nplay crucial roles in driving these behavioral shifts. \nCultural Transformations"
+    ]
+  },
+  {
+    "question": "什么是迁地保护（Ex-situ conservation）？",
+    "answer": "迁地保护是指在物种自然栖息地之外（如动物园、植物园和种子库）保护物种。",
+    "type": "直接事实题",
+    "contexts": [
+      "long-term success. \nEx-Situ Conservation \nEx-situ conservation involves protecting species outside their natural habitats, such as in \nzoos, botanical gardens, and seed banks. These efforts can preserve genetic diversity, support \nbreeding programs, and facilitate reintroduction into the wild. Ex-situ conservation",
+      "teachers' knowledge and skills. Supportive networks and communities of practice enable the \nsharing of ideas and experiences. \nCommunity Education \nCommunity education initiatives raise awareness and promote action at the local level. \nWorkshops, seminars, and public events can engage diverse audiences and encourage",
+      "land management into policies and programs is essential for climate resilience. \nCoastal Protection \nProtecting and restoring coastal ecosystems, such as mangroves, salt marshes, and seagrasses, \nreduces the impacts of sea level rise and storm surges. These ecosystems act as natural"
+    ]
+  },
+  {
+    "question": "结合片段内容，为什么公民科学与物联网技术都能促进气候行动？",
+    "answer": "公民科学通过提升数据准确性、提高公众意识并促进社区参与来推动气候知识与行动；物联网则通过让照明系统和家电根据占用与使用模式自动调节、实现预测性维护和高效资源管理来降低能耗，从而共同促进气候行动。",
+    "type": "推理融合题",
+    "contexts": [
+      "empowers individuals to contribute to climate knowledge and action. Citizen science projects \ncan enhance data accuracy, raise awareness, and foster community engagement. \nHope and Inspiration \nPositive Narratives",
+      "It is a versatile and scalable solution for reducing carbon emissions. Advances in solar \ntechnology and decreasing costs make it an attractive option for many regions. \nWind Power \nWind power generates electricity using wind turbines. It is one of the fastest-growing",
+      "lighting systems, and appliances can adjust their operation based on occupancy and usage \npatterns, reducing energy consumption. IoT also enables predictive maintenance and efficient \nresource management. \nArtificial Intelligence (AI)"
+    ]
+  },
+  {
+    "question": "文档片段是否提到“扩大碳捕集与封存技术规模对实现净零排放并不重要”？",
+    "answer": "否。片段明确指出“扩大这些技术规模对实现净零排放至关重要”。",
+    "type": "反向验证题",
+    "contexts": [
+      "systems, and bike-sharing programs. Urban planning that prioritizes public transportation and \nnon-motorized transit is key. \nSustainable Agriculture and Land Use \nPrecision Agriculture \nPrecision agriculture uses technology to monitor and manage crop production more",
+      "challenges. This includes collaboration between scientists, policymakers, businesses, and \ncommunities. Interdisciplinary research and solutions are more holistic and effective. \nCitizen Science \nCitizen science involves engaging the public in scientific research and data collection. This",
+      "capture and storage (BECCS), direct air capture, and mineral carbonation. Scaling up these \ntechnologies is essential for achieving net-zero emissions. \nAdvanced Materials \nDeveloping advanced materials that enhance energy efficiency and reduce emissions is a key"
+    ]
+  },
+  {
+    "question": "《巴黎协定》于哪一年通过？",
+    "answer": "《巴黎协定》于2015年通过。",
+    "type": "直接事实题",
+    "contexts": [
+      "the Paris Agreement. Global cooperation under the UNFCCC is crucial for coordinated \nclimate action. \nParis Agreement \nThe Paris Agreement, adopted in 2015, aims to limit global warming to well below 2 degrees \nCelsius above pre-industrial levels, with efforts to limit the increase to 1.5 degrees Celsius.",
+      "National and Local Leadership \nInnovative Policies and Programs \nNational and local governments are implementing innovative policies and programs to \naddress climate change. Examples include renewable energy mandates, green building codes,",
+      "Industrial Efficiency \nEnhancing the energy efficiency of industrial processes and equipment can reduce emissions \nand lower operating costs. This includes upgrading machinery, optimizing production \nprocesses, and recovering waste heat. Innovations in industrial practices are key to achieving \nsustainability goals."
+    ]
+  },
+  {
+    "question": "气候变化与哪些极端天气事件的频率和严重性增加有关？",
+    "answer": "与飓风、热浪、干旱和强降雨等极端天气事件的频率和严重性增加有关。",
+    "type": "直接事实题",
+    "contexts": [
+      "managed retreats. \nExtreme Weather Events \nClimate change is linked to an increase in the frequency and severity of extreme weather \nevents, such as hurricanes, heatwaves, droughts, and heavy rainfall. These events can have \ndevastating impacts on communities, economies, and ecosystems. \nHurricanes and Typhoons",
+      "generations. The journey ahead requires dedication, creativity, and collective effort from all \nsectors of society. \nChapter 9: Climate Change and Biodiversity \nImpact on Ecosystems \nTerrestrial Ecosystems \nClimate change is altering terrestrial ecosystems by shifting habitat ranges, changing species",
+      "ensuring the integrity of supply chains. Blockchain-based solutions are being explored for \nvarious climate-related applications. \nBioengineering \nBioengineering approaches, such as biochar production and algae cultivation, offer \ninnovative solutions for carbon sequestration and sustainable resource management. These"
+    ]
+  },
+  {
+    "question": "结合片段，若要在UNFCCC框架下推进《巴黎协定》控温目标并应对城市热浪风险，可采用哪些创新融资模式来动员资金？",
+    "answer": "可采用绿色债券、影响力投资和众筹等创新融资模式来动员资金，以支持气候行动，从而在UNFCCC框架下推进《巴黎协定》将升温控制在远低于2°C并努力限制到1.5°C的目标，并用于应对城市因“城市热岛效应”而更脆弱的热浪风险。",
+    "type": "推理融合题",
+    "contexts": [
+      "own solutions fosters ownership and sustainability. \nInnovative Financing Models \nNew financing models are emerging to support climate action and sustainable development. \nExamples include green bonds, impact investing, and crowdfunding. These models mobilize",
+      "significant increases than others. \nHeatwaves \nHeatwaves are becoming more frequent and severe, posing risks to human health, agriculture, \nand infrastructure. Cities are particularly vulnerable due to the \"urban heat island\" effect.",
+      "the Paris Agreement. Global cooperation under the UNFCCC is crucial for coordinated \nclimate action. \nParis Agreement \nThe Paris Agreement, adopted in 2015, aims to limit global warming to well below 2 degrees \nCelsius above pre-industrial levels, with efforts to limit the increase to 1.5 degrees Celsius."
+    ]
+  },
+  {
+    "question": "淡水生态系统包括哪些类型？",
+    "answer": "包括河流、湖泊和湿地。",
+    "type": "直接事实题",
+    "contexts": [
+      "enhance local resilience and biodiversity. \nEducation and Awareness \nRaising public awareness about climate change and sustainability is crucial for driving action. \nEducational programs, media campaigns, and community events can inform and inspire",
+      "Participatory Governance \nParticipatory governance involves actively engaging citizens and stakeholders in decision-",
+      "Freshwater Ecosystems \nFreshwater ecosystems, including rivers, lakes, and wetlands, are affected by changes in \nprecipitation patterns, temperature, and water flow. These changes can lead to altered water \nquality, habitat loss, and reduced biodiversity. Freshwater species, including fish and"
+    ]
+  },
+  {
+    "question": "要同时提升城市韧性、促进性别平等并实现净零排放，片段分别指出应采取哪些关键措施？",
+    "answer": "提升城市韧性：发展绿色基础设施（如公园、湿地、绿色屋顶）以增强韧性并降低损害风险、保障基本服务；促进性别平等：实施性别响应型气候政策，确保女性参与气候决策，支持女性农民和企业家，并提供教育与资源获取；实现净零排放：扩大碳移除技术规模（如BECCS、直接空气捕集、矿物碳化），并开发提升能效、减少排放的先进材料。",
+    "type": "推理融合题",
+    "contexts": [
+      "conditions. Resilient infrastructure reduces the risk of damage and ensures the continued \nprovision of essential services. \nGreen Infrastructure \nGreen infrastructure, such as parks, wetlands, and green roofs, enhances urban resilience by",
+      "Gender-Responsive Policies \nGender-responsive climate policies address the specific needs and contributions of women. \nThis includes ensuring women's participation in climate decision-making, supporting female \nfarmers and entrepreneurs, and providing access to education and resources. Gender equality",
+      "capture and storage (BECCS), direct air capture, and mineral carbonation. Scaling up these \ntechnologies is essential for achieving net-zero emissions. \nAdvanced Materials \nDeveloping advanced materials that enhance energy efficiency and reduce emissions is a key"
+    ]
+  },
+  {
+    "question": "文档是否提到“Fridays for Future、Extinction Rebellion、Sunrise Movement”与碳封存技术属于同一类技术方案？",
+    "answer": "否。文档将Fridays for Future、Extinction Rebellion、Sunrise Movement描述为动员公众支持气候行动的文化运动，而碳封存相关内容被描述为技术方案。",
+    "type": "反向验证题",
+    "contexts": [
+      "innovative solutions for carbon sequestration and sustainable resource management. These \ntechnologies have the potential to enhance soil health, improve agricultural yields, and reduce \nemissions. \nPolicy and Governance \nIntegrated Climate Policies",
+      "Youth Leadership \nYouth are powerful advocates for climate action. Empowering young people through \neducation, mentorship, and leadership opportunities enables them to drive change. Youth-led \ninitiatives, such as school strikes for climate, demonstrate the potential of young voices to",
+      "Cultural movements play a crucial role in mobilizing public support for climate action. \nMovements such as Fridays for Future, Extinction Rebellion, and the Sunrise Movement have \nbrought climate issues to the forefront of public discourse. These movements use creative"
+    ]
+  },
+  {
+    "question": "结合片段内容，若要同时减少交通与农业对气候变化的影响，应优先采取哪两类策略？",
+    "answer": "交通方面应通过城市规划优先发展公共交通与非机动车出行（如自行车共享等）；农业方面应减少甲烷等排放来源（如畜牧、稻田）并改进管理方式（可借助精准农业技术监测与管理作物生产）。",
+    "type": "推理融合题",
+    "contexts": [
+      "systems, and bike-sharing programs. Urban planning that prioritizes public transportation and \nnon-motorized transit is key. \nSustainable Agriculture and Land Use \nPrecision Agriculture \nPrecision agriculture uses technology to monitor and manage crop production more",
+      "sharing knowledge, experiences, and ideas. Engaging the public fosters a sense of ownership \nand responsibility. \nChapter 12: The Path Forward",
+      "indigenous communities and wildlife. \nAgriculture \nAgriculture contributes to climate change through methane emissions from livestock, rice \npaddies, and the use of synthetic fertilizers. Methane is a potent greenhouse gas with a much \nhigher heat-trapping capability than CO2, albeit in smaller quantities."
+    ]
+  },
+  {
+    "question": "文段中提到的“绿色基础设施”和“有效倡导”分别如何提升城市韧性并推动气候政策落地？",
+    "answer": "绿色基础设施（如公园、湿地、绿色屋顶）通过增强城市韧性来降低风险并支持关键服务的持续提供；有效倡导通过游说、公共宣传和与志同道合组织结成联盟，促使采纳更有雄心且更公平的气候政策，从而推动政策落地。",
+    "type": "推理融合题",
+    "contexts": [
+      "conditions. Resilient infrastructure reduces the risk of damage and ensures the continued \nprovision of essential services. \nGreen Infrastructure \nGreen infrastructure, such as parks, wetlands, and green roofs, enhances urban resilience by",
+      "essential for driving systemic change. This includes lobbying, public campaigns, and forming \ncoalitions with like-minded organizations. Effective advocacy can lead to the adoption of \nambitious and equitable climate policies. \nYouth Leadership",
+      "climate policies. Initiatives include setting emission reduction targets, investing in renewable"
+    ]
+  }
+]
